@@ -1,0 +1,37 @@
+arrival,team,regime,lambda,selected,development_cost,test_cost
+Steady,3,Static,0.5,Pooled gain,21.658333333333335,23.1
+Steady,3,Expertise,0.5,Pooled gain,23.32,25.242916666666666
+Burst,3,Static,0.5,Pooled gain,26.28,27.335
+Burst,3,Expertise,0.5,Reviewer-aware,27.16583333333333,28.614583333333332
+Steady,3,Static,2.0,Pooled gain,32.30833333333333,34.230000000000004
+Steady,3,Load and reliance,0.5,Reviewer-aware,32.829166666666666,34.93125
+Burst,3,Load and reliance,0.5,Reviewer-aware,34.986666666666665,35.580416666666665
+Steady,3,Expertise,2.0,Reviewer-aware,35.475,37.52083333333333
+Burst,3,Static,2.0,Pooled gain,38.348333333333336,40.38583333333334
+Steady,1,Static,0.5,Pooled gain,40.2875,41.17208333333333
+Burst,3,Expertise,2.0,Reviewer-aware,40.87833333333333,44.7
+Burst,1,Static,0.5,Pooled gain,41.869166666666665,41.99208333333333
+Steady,1,Expertise,0.5,Reviewer-aware,41.9825,42.71
+Steady,3,Static,5.0,Pooled gain,42.41666666666667,44.072500000000005
+Burst,1,Expertise,0.5,Reviewer-aware,43.160833333333336,43.60625
+Steady,1,Load and reliance,0.5,Reviewer-aware,45.163333333333334,46.652499999999996
+Burst,1,Load and reliance,0.5,Reviewer-aware,45.91666666666667,47.224583333333335
+Burst,3,Static,5.0,Pooled gain,46.888333333333335,49.11833333333333
+Steady,3,Expertise,5.0,Pooled gain,50.59666666666667,52.81166666666667
+Burst,3,Expertise,5.0,Reviewer-aware,53.76166666666667,56.36416666666666
+Steady,1,Static,2.0,Pooled gain,56.18833333333333,58.042500000000004
+Burst,1,Static,2.0,Pooled gain,58.878333333333345,60.91916666666667
+Steady,1,Expertise,2.0,Pooled gain,59.385000000000005,62.6725
+Burst,3,Load and reliance,2.0,Reviewer-aware,59.57833333333333,63.09666666666667
+Steady,3,Load and reliance,2.0,Reviewer-aware,59.60666666666667,63.845000000000006
+Burst,1,Expertise,2.0,Pooled gain,61.59333333333333,64.41499999999999
+Steady,1,Static,5.0,Pooled gain,71.465,74.19166666666666
+Burst,1,Load and reliance,2.0,Reviewer-aware,73.35,75.1625
+Steady,1,Load and reliance,2.0,Reviewer-aware,73.59,76.00416666666666
+Steady,1,Expertise,5.0,Pooled gain,77.875,83.02250000000001
+Burst,1,Static,5.0,EDF,78.28666666666666,83.42333333333333
+Burst,3,Load and reliance,5.0,Reviewer-aware,81.27666666666667,81.38166666666667
+Steady,3,Load and reliance,5.0,Reviewer-aware,81.60499999999999,83.3425
+Burst,1,Expertise,5.0,Reviewer-aware,84.595,87.46666666666667
+Steady,1,Load and reliance,5.0,Reviewer-aware,96.19,102.09416666666667
+Burst,1,Load and reliance,5.0,Reviewer-aware,98.79666666666667,103.8075

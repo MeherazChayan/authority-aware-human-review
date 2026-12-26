@@ -1,0 +1,11 @@
+PASS: 2,160 new development/test scenarios, 10,800 policy runs, paired intervals and protected gate invariant verified.
+PASS: configuration selector trained only on the 20 development seeds and evaluated on 40 test seeds.
+PASS: 480 first-tool records match original archive hashes; 200 grouped calibration predictions verified.
+PASS: all 8,400 policy windows, 16,800,000 simulated decisions, two contrast records, 80 seeds and both proposal files verified; representative trace independently reconciled.
+loss_heatmap_clustered.pdf PASS: loss matrix and normalised dendrogram heights match
+followup_heatmap_clustered.pdf PASS: loss matrix and normalised dendrogram heights match
+PASS: 1,200 queue scenarios, 10,800 policy evaluations, 2,592,000 policy-proposal decisions and matching bounds verified.
+PASS: Qwen/Qwen2.5-0.5B-Instruct-GGUF 100 actual model responses, 400 paired context/policy/draw rows and gate invariant verified.
+PASS: Qwen/Qwen2.5-1.5B-Instruct-GGUF 100 actual model responses, 400 paired context/policy/draw rows and gate invariant verified.
+PASS: shared inputs and protocol hashes verified for both model sizes.
+PASS: true predictive entropy baseline with matched original seeds.

@@ -1,0 +1,8 @@
+{
+  "case_count": 39,
+  "task_count": 13,
+  "selection": "all ungated archived round-1 cases with the same first executed candidate across all three conditions and a second step",
+  "source_sha256": "a3949c5e0779ae16e1631371958450eb5ffce50b7e0c1f3cb7fc585382180e15",
+  "prompt_sha256": "9ed9ea6349e81264d27a5dba7f752f76e90eed27499ab989103ce451cdc1ece8",
+  "seed": 463991
+}

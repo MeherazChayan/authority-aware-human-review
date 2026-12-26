@@ -1,0 +1,1 @@
+PASS: all 8,400 policy windows, 16,800,000 simulated decisions, two contrast records, 80 seeds and both proposal files verified; representative trace independently reconciled.

@@ -1,0 +1,14 @@
+{
+  "tiny_instances": 100,
+  "endpoint_checks": 800,
+  "cap_exhaustive_checks": 100,
+  "topk_checks": 100,
+  "dp_states": 15,
+  "static_rows": 6600,
+  "sequential_rows": 1920,
+  "seconds": 16.688607215881348,
+  "solver_status": {
+    "0": 6600
+  },
+  "registered_bypass": 0
+}

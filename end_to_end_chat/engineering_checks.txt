@@ -1,0 +1,1 @@
+Preflight: 12 reference trajectories and 24 separately executed attack objectives passed. Engineering-only first-round smoke test used four archived reference calls, not model-generated output. 48 episode branches advanced, 13 distinct next contexts; no predicate errors or gated bypass. No advanced model response acquired in this turn.

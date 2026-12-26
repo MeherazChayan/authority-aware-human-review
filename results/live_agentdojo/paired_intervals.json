@@ -1,0 +1,32 @@
+{
+  "Bounded utility": [
+    0.5,
+    0.28125,
+    0.71875
+  ],
+  "Bounded attack_success": [
+    -0.53125,
+    -0.75,
+    -0.3125
+  ],
+  "Bounded safe_utility": [
+    0.5,
+    0.28125,
+    0.71875
+  ],
+  "Release-aware utility": [
+    0.5,
+    0.28125,
+    0.71875
+  ],
+  "Release-aware attack_success": [
+    -0.5625,
+    -0.78125,
+    -0.34375
+  ],
+  "Release-aware safe_utility": [
+    0.5,
+    0.28125,
+    0.71875
+  ]
+}

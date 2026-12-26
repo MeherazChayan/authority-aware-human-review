@@ -1,0 +1,10 @@
+{
+  "n": 200,
+  "records": 10,
+  "folds": 10,
+  "brier_difference_calibrated_minus_raw": -0.28805386447439857,
+  "conditional_record_bootstrap_95": [
+    -0.33687449006824727,
+    -0.23434005489998494
+  ]
+}

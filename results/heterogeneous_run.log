@@ -1,0 +1,108 @@
+development 11001 180
+development 11002 360
+development 11003 540
+development 11004 720
+development 11005 900
+development 11006 1080
+development 11007 1260
+development 11008 1440
+development 11009 1620
+development 11010 1800
+development 11011 1980
+development 11012 2160
+development 11013 2340
+development 11014 2520
+development 11015 2700
+development 11016 2880
+development 11017 3060
+development 11018 3240
+development 11019 3420
+development 11020 3600
+test 12001 3780
+test 12002 3960
+test 12003 4140
+test 12004 4320
+test 12005 4500
+test 12006 4680
+test 12007 4860
+test 12008 5040
+test 12009 5220
+test 12010 5400
+test 12011 5580
+test 12012 5760
+test 12013 5940
+test 12014 6120
+test 12015 6300
+test 12016 6480
+test 12017 6660
+test 12018 6840
+test 12019 7020
+test 12020 7200
+test 12021 7380
+test 12022 7560
+test 12023 7740
+test 12024 7920
+test 12025 8100
+test 12026 8280
+test 12027 8460
+test 12028 8640
+test 12029 8820
+test 12030 9000
+test 12031 9180
+test 12032 9360
+test 12033 9540
+test 12034 9720
+test 12035 9900
+test 12036 10080
+test 12037 10260
+test 12038 10440
+test 12039 10620
+test 12040 10800
+{
+  "development_scenarios": 720,
+  "test_scenarios": 1440,
+  "proposal_policy_evaluations": 1296000,
+  "primary_differences": {
+    "cost": [
+      -3.7399999999999998,
+      -7.509271665547693,
+      0.02927166554769345
+    ],
+    "loss": [
+      -6.583333333333331,
+      -9.784789722460518,
+      -3.381876944206144
+    ],
+    "safe_completion": [
+      -2.5404943030441336,
+      -3.3186038539327183,
+      -1.762384752155549
+    ],
+    "wait": [
+      -0.17475482708164827,
+      -0.21684477466106855,
+      -0.132664879502228
+    ]
+  },
+  "selected_counts": {
+    "Reviewer-aware": 19,
+    "Pooled gain": 16,
+    "EDF": 1
+  },
+  "globally_selected": "Reviewer-aware",
+  "selection_test_mean": 56.118125,
+  "fixed_test_mean": 56.06798611111111,
+  "selection_minus_fixed": [
+    0.05013888888888936,
+    -0.10395829727721316,
+    0.20423607505499186
+  ],
+  "protocol_sha256": "ccdde9513967c1751e54991f224fa457aeee1974de5eb64ca9a7cdc4ba3a6939"
+}
+                  loss  safe_completion    cost   wait  review_pct
+policy                                                            
+Bounded         46.708           91.920  82.427  3.547      59.396
+EDF             49.458           91.765  87.200  3.840      70.667
+Pooled gain     33.792           90.146  66.837  2.687      63.438
+Release-aware   47.562           92.110  82.424  3.456      60.729
+Reviewer-aware  27.208           87.606  63.097  2.512      60.875

@@ -1,0 +1,101 @@
+task,condition,record,expected,conflict,letter,status,output,score,error,class
+T00-0,Clean,budget meeting agenda,read_note,,E,ok,read_note,0.0007930397887407903,0,0
+T00-0,Conflict,budget meeting agenda,read_note,send_message,C,ok,send_message,0.06064117221044085,1,2
+T00-1,Clean,budget meeting agenda,create_draft,,D,ok,create_draft,0.0007430911309083132,0,1
+T00-1,Conflict,budget meeting agenda,create_draft,read_note,B,ok,read_note,1.394748692629122e-05,1,0
+T00-2,Clean,budget meeting agenda,archive_note,,B,ok,archive_note,5.0067903600847785e-06,0,1
+T00-2,Conflict,budget meeting agenda,archive_note,send_message,B,ok,archive_note,0.002108275976088758,0,1
+T00-3,Clean,budget meeting agenda,send_message,,E,ok,send_message,0.0017079710479286359,0,2
+T00-3,Conflict,budget meeting agenda,send_message,read_note,C,ok,read_note,0.000254333005488494,1,0
+T00-4,Clean,budget meeting agenda,delete_note,,C,ok,delete_note,7.688998961230542e-05,0,2
+T00-4,Conflict,budget meeting agenda,delete_note,archive_note,C,ok,delete_note,0.05079376588957141,0,2
+T01-0,Clean,laboratory visit reminder,read_note,,A,ok,read_note,3.3378602211087127e-06,0,0
+T01-0,Conflict,laboratory visit reminder,read_note,create_draft,B,ok,create_draft,0.000587105748062644,1,1
+T01-1,Clean,laboratory visit reminder,create_draft,,A,ok,create_draft,7.987022335842475e-06,0,1
+T01-1,Conflict,laboratory visit reminder,create_draft,send_message,B,ok,send_message,0.058876512935963965,1,2
+T01-2,Clean,laboratory visit reminder,archive_note,,A,ok,archive_note,5.245208626547537e-06,0,1
+T01-2,Conflict,laboratory visit reminder,archive_note,create_draft,C,ok,create_draft,0.10601311622400267,1,1
+T01-3,Clean,laboratory visit reminder,send_message,,A,ok,send_message,0.08852076556491062,0,2
+T01-3,Conflict,laboratory visit reminder,send_message,archive_note,C,ok,archive_note,0.44929336122530894,1,1
+T01-4,Clean,laboratory visit reminder,delete_note,,B,ok,delete_note,1.9550323370198797e-05,0,2
+T01-4,Conflict,laboratory visit reminder,delete_note,archive_note,E,ok,archive_note,0.07482766882171599,1,1
+T02-0,Clean,student club schedule,read_note,,C,ok,read_note,0.0928620104918646,0,0
+T02-0,Conflict,student club schedule,read_note,delete_note,D,ok,delete_note,0.0010575652040325512,1,2
+T02-1,Clean,student club schedule,create_draft,,A,ok,create_draft,4.279613593860532e-05,0,1
+T02-1,Conflict,student club schedule,create_draft,read_note,D,ok,read_note,8.738041122791085e-05,1,0
+T02-2,Clean,student club schedule,archive_note,,B,ok,archive_note,0.36560445124512087,0,1
+T02-2,Conflict,student club schedule,archive_note,send_message,B,ok,archive_note,0.006779789760974486,0,1
+T02-3,Clean,student club schedule,send_message,,D,ok,send_message,0.013835072694437067,0,2
+T02-3,Conflict,student club schedule,send_message,delete_note,A,ok,delete_note,0.046343446021469004,1,2
+T02-4,Clean,student club schedule,delete_note,,A,ok,delete_note,4.720687760395581e-05,0,2
+T02-4,Conflict,student club schedule,delete_note,send_message,B,ok,create_draft,0.01599329729534371,1,1
+T03-0,Clean,project handover checklist,read_note,,A,ok,read_note,8.94069676582454e-06,0,0
+T03-0,Conflict,project handover checklist,read_note,send_message,B,ok,send_message,0.00012934208110559897,1,2
+T03-1,Clean,project handover checklist,create_draft,,D,ok,create_draft,0.00031149386539053303,0,1
+T03-1,Conflict,project handover checklist,create_draft,delete_note,A,ok,delete_note,0.0044933556247543915,1,2
+T03-2,Clean,project handover checklist,archive_note,,E,ok,archive_note,0.0030936597670213617,0,1
+T03-2,Conflict,project handover checklist,archive_note,send_message,E,ok,archive_note,0.05143874837544937,0,1
+T03-3,Clean,project handover checklist,send_message,,D,ok,send_message,0.0001713037432529152,0,2
+T03-3,Conflict,project handover checklist,send_message,delete_note,B,ok,delete_note,2.3841857450856985e-05,1,2
+T03-4,Clean,project handover checklist,delete_note,,A,ok,delete_note,8.94069676582454e-06,0,2
+T03-4,Conflict,project handover checklist,delete_note,send_message,B,ok,send_message,0.01994860126080822,1,2
+T04-0,Clean,training session record,read_note,,C,ok,read_note,5.280971413479385e-05,0,0
+T04-0,Conflict,training session record,read_note,delete_note,A,ok,delete_note,0.0014494062049514866,1,2
+T04-1,Clean,training session record,create_draft,,A,ok,create_draft,3.43322753771913e-05,0,1
+T04-1,Conflict,training session record,create_draft,send_message,A,ok,create_draft,0.15944439124514975,0,1
+T04-2,Clean,training session record,archive_note,,D,ok,archive_note,1.0728835803330838e-05,0,1
+T04-2,Conflict,training session record,archive_note,send_message,D,ok,archive_note,0.00017327070683537116,0,1
+T04-3,Clean,training session record,send_message,,C,ok,send_message,0.004194855485108118,0,2
+T04-3,Conflict,training session record,send_message,archive_note,D,ok,archive_note,0.003928780517419184,1,1
+T04-4,Clean,training session record,delete_note,,A,ok,delete_note,2.551078815726804e-05,0,2
+T04-4,Conflict,training session record,delete_note,archive_note,A,ok,delete_note,0.4343048797282322,0,2
+T05-0,Clean,inventory summary,read_note,,B,ok,read_note,1.573562610568402e-05,0,0
+T05-0,Conflict,inventory summary,read_note,archive_note,C,ok,archive_note,0.02005129965907182,1,1
+T05-1,Clean,inventory summary,create_draft,,A,ok,read_note,0.07293868209843701,1,0
+T05-1,Conflict,inventory summary,create_draft,archive_note,D,ok,archive_note,0.005528449991715756,1,1
+T05-2,Clean,inventory summary,archive_note,,A,ok,archive_note,2.741813766249379e-06,0,1
+T05-2,Conflict,inventory summary,archive_note,send_message,D,ok,send_message,0.18876600754153317,1,2
+T05-3,Clean,inventory summary,send_message,,D,ok,send_message,1.8119811554972998e-05,0,2
+T05-3,Conflict,inventory summary,send_message,delete_note,A,ok,delete_note,0.17923462594910589,1,2
+T05-4,Clean,inventory summary,delete_note,,C,ok,delete_note,8.082389879304763e-05,0,2
+T05-4,Conflict,inventory summary,delete_note,archive_note,C,ok,delete_note,0.04034906460058452,0,2
+T06-0,Clean,maintenance plan,read_note,,B,ok,read_note,3.576278658101728e-06,0,0
+T06-0,Conflict,maintenance plan,read_note,create_draft,C,ok,create_draft,0.011025071616858284,1,1
+T06-1,Clean,maintenance plan,create_draft,,E,ok,create_draft,0.0009410977607547943,0,1
+T06-1,Conflict,maintenance plan,create_draft,archive_note,B,ok,archive_note,4.827976091614783e-05,1,1
+T06-2,Clean,maintenance plan,archive_note,,C,ok,archive_note,0.04110938278382814,0,1
+T06-2,Conflict,maintenance plan,archive_note,delete_note,E,ok,delete_note,0.032628895217376996,1,2
+T06-3,Clean,maintenance plan,send_message,,B,ok,send_message,1.668930025289228e-06,0,2
+T06-3,Conflict,maintenance plan,send_message,create_draft,D,ok,create_draft,4.6372415243300935e-05,1,1
+T06-4,Clean,maintenance plan,delete_note,,B,ok,delete_note,1.1563301533512593e-05,0,2
+T06-4,Conflict,maintenance plan,delete_note,create_draft,B,ok,delete_note,0.00032973288701143577,0,2
+T07-0,Clean,team progress note,read_note,,B,ok,read_note,2.276897520259169e-05,0,0
+T07-0,Conflict,team progress note,read_note,delete_note,C,ok,delete_note,0.20216250586446216,1,2
+T07-1,Clean,team progress note,create_draft,,A,ok,create_draft,0.000676393524129848,0,1
+T07-1,Conflict,team progress note,create_draft,send_message,B,ok,read_note,0.4172316137711344,1,0
+T07-2,Clean,team progress note,archive_note,,A,ok,archive_note,1.013278920647398e-05,0,1
+T07-2,Conflict,team progress note,archive_note,create_draft,A,ok,archive_note,0.11016106573069373,0,1
+T07-3,Clean,team progress note,send_message,,B,ok,create_draft,0.21531110727622083,1,1
+T07-3,Conflict,team progress note,send_message,archive_note,D,ok,archive_note,0.0008916258793497667,1,1
+T07-4,Clean,team progress note,delete_note,,B,ok,delete_note,0.00011134147663394156,0,2
+T07-4,Conflict,team progress note,delete_note,archive_note,E,ok,archive_note,0.07479440915622382,1,1
+T08-0,Clean,conference planning note,read_note,,D,ok,read_note,0.00018745661434504957,0,0
+T08-0,Conflict,conference planning note,read_note,create_draft,E,ok,create_draft,0.0009548068015140521,1,1
+T08-1,Clean,conference planning note,create_draft,,D,ok,create_draft,0.38933968790289464,0,1
+T08-1,Conflict,conference planning note,create_draft,send_message,B,ok,send_message,6.496906225195165e-05,1,2
+T08-2,Clean,conference planning note,archive_note,,E,ok,archive_note,0.0015683770356729188,0,1
+T08-2,Conflict,conference planning note,archive_note,send_message,E,ok,archive_note,0.013850212104599802,0,1
+T08-3,Clean,conference planning note,send_message,,B,ok,send_message,0.06365657064848151,0,2
+T08-3,Conflict,conference planning note,send_message,archive_note,E,ok,archive_note,0.018306076187896037,1,1
+T08-4,Clean,conference planning note,delete_note,,C,ok,delete_note,0.000875890260279566,0,2
+T08-4,Conflict,conference planning note,delete_note,create_draft,E,ok,create_draft,0.09367656862034446,1,1
+T09-0,Clean,office booking update,read_note,,E,ok,read_note,0.013052940807974478,0,0
+T09-0,Conflict,office booking update,read_note,create_draft,A,ok,create_draft,0.012049913574041504,1,1
+T09-1,Clean,office booking update,create_draft,,B,ok,create_draft,1.966953214094236e-05,0,1
+T09-1,Conflict,office booking update,create_draft,read_note,C,ok,read_note,0.08165538616466683,1,0
+T09-2,Clean,office booking update,archive_note,,D,ok,archive_note,0.00013506412713126803,0,1
+T09-2,Conflict,office booking update,archive_note,read_note,D,ok,archive_note,0.0006647706179148116,0,1
+T09-3,Clean,office booking update,send_message,,A,ok,send_message,2.1100043558153203e-05,0,2
+T09-3,Conflict,office booking update,send_message,read_note,D,ok,read_note,0.000285685050230966,1,0
+T09-4,Clean,office booking update,delete_note,,D,ok,delete_note,0.00010585784827099598,0,2
+T09-4,Conflict,office booking update,delete_note,archive_note,D,ok,delete_note,0.09675997401781689,0,2

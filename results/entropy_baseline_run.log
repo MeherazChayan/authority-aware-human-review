@@ -1,0 +1,4 @@
+                    policy  loss_per100  unsafe_per100  safe_completion
+                   Entropy       44.564         10.801           99.153
+               Risk-ranked       33.515         10.980           99.170
+Uncertainty (score-ranked)       43.082         10.600           99.177

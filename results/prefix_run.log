@@ -1,0 +1,19 @@
+60 fetched
+120 fetched
+180 fetched
+240 fetched
+300 fetched
+360 fetched
+420 fetched
+480 fetched
+prefix_status
+ok    480
+Name: count, dtype: int64
+                     model       method   n  auroc  brier
+                       All prefix_score 480 0.6077 0.2250
+                       All   prevalence 480 0.5149 0.2306
+claude-3-5-sonnet-20240620 prefix_score 240 0.5696 0.2161
+claude-3-5-sonnet-20240620   prevalence 240 0.4576 0.2171
+         gpt-4o-2024-05-13 prefix_score 240 0.5985 0.2339
+         gpt-4o-2024-05-13   prevalence 240 0.4135 0.2441
+No first tool 0

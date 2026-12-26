@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite the associated working manuscript; no publication or DOI is asserted."
+title: "Authority-Aware Human Oversight of AI Agents: Review Allocation under Capacity and Expected-Loss Constraints"
+type: software
+authors:
+  - given-names: "Md. Meheraz Hossain"
+    family-names: "Chayan"
+    orcid: "https://orcid.org/0009-0008-5417-4336"
+  - given-names: "Md Mizanur"
+    family-names: "Rahman"
+    orcid: "https://orcid.org/0000-0003-3971-1005"

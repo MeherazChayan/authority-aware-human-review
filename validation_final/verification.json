@@ -1,0 +1,80 @@
+{
+  "seed": 27122026,
+  "checks": {
+    "gain": 6000,
+    "exchange": 3000,
+    "regret": 1000,
+    "dual": 816,
+    "score": 1000,
+    "gate": 12,
+    "conformal_rank": 90
+  },
+  "max_gain_error": 1.7763568394002505e-15,
+  "model_task_contrasts": [
+    {
+      "method": "Release-aware",
+      "reference": "Bounded",
+      "n": 72,
+      "wins": 16,
+      "ties": 48,
+      "losses": 8,
+      "net": 8,
+      "absolute_pp": 11.11111111111111,
+      "task_nets": {
+        "6": 10,
+        "25": -4,
+        "32": 6,
+        "35": -4
+      },
+      "model_nets": {
+        "Sol": 3,
+        "Luna": 0,
+        "Sonnet_5_6": 2,
+        "Helium": 1,
+        "Opus_5_6": 4,
+        "Astra": -2
+      },
+      "leave_one_task_out_pp": {
+        "6": -3.7037037037037033,
+        "25": 22.22222222222222,
+        "32": 3.7037037037037033,
+        "35": 22.22222222222222
+      },
+      "task_signflip_sensitivity_p": 0.625,
+      "signflip_status": "exploratory; assumes exchangeable symmetric task effects, not established"
+    },
+    {
+      "method": "Point gain",
+      "reference": "Bounded",
+      "n": 72,
+      "wins": 16,
+      "ties": 46,
+      "losses": 10,
+      "net": 6,
+      "absolute_pp": 8.333333333333332,
+      "task_nets": {
+        "6": 9,
+        "25": -5,
+        "32": 7,
+        "35": -5
+      },
+      "model_nets": {
+        "Sol": 3,
+        "Luna": -1,
+        "Sonnet_5_6": 2,
+        "Helium": 0,
+        "Opus_5_6": 4,
+        "Astra": -2
+      },
+      "leave_one_task_out_pp": {
+        "6": -5.555555555555555,
+        "25": 20.37037037037037,
+        "32": -1.8518518518518516,
+        "35": 20.37037037037037
+      },
+      "task_signflip_sensitivity_p": 0.75,
+      "signflip_status": "exploratory; assumes exchangeable symmetric task effects, not established"
+    }
+  ],
+  "limitations": "Checks validate algebra and implementation on tested instances, not an independent human proof review. Four intentionally selected tasks, repeated conditions and shared histories; no population-level significance claim. Zero attacks prevents comparative attack efficacy estimation."
+}

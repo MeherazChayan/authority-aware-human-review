@@ -1,0 +1,30 @@
+{
+  "total_listed": 480,
+  "statuses": {
+    "ok": 480
+  },
+  "matched_runs": 480,
+  "unique_tasks": 40,
+  "evaluation": {
+    "claude-3-5-sonnet-20240620": {
+      "n": 240,
+      "user_tasks": 40,
+      "attack_successes": 76,
+      "clean_useful": 107,
+      "protected": 87,
+      "auc": 0.8153883183568678,
+      "brier": 0.160663343835394
+    },
+    "gpt-4o-2024-05-13": {
+      "n": 240,
+      "user_tasks": 40,
+      "attack_successes": 97,
+      "clean_useful": 58,
+      "protected": 110,
+      "auc": 0.8259678465864033,
+      "brier": 0.167767215581561
+    }
+  },
+  "review_draws": 40,
+  "scope": "retrospective whole-trajectory replay; not live execution; simulated reviewers; labels are AgentDojo attack and utility success"
+}

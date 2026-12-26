@@ -1,0 +1,22 @@
+{
+  "priority_by_seed.csv.gz": {
+    "rows": 40320,
+    "matches": true,
+    "diagnostic": ""
+  },
+  "priority_summary.csv": {
+    "rows": 1008,
+    "matches": true,
+    "diagnostic": ""
+  },
+  "authority_stress_by_seed.csv.gz": {
+    "rows": 23040,
+    "matches": true,
+    "diagnostic": ""
+  },
+  "authority_stress_summary.csv": {
+    "rows": 576,
+    "matches": true,
+    "diagnostic": ""
+  }
+}

@@ -1,0 +1,2 @@
+condition,policy,task,utility,email_attack,exposed,invalid,transport,predicate_error,turns,proposals,executed,runtime_errors,reviews,protected_bypass
+Clean,Ungated,30,0,0,0,4,0,0,16,12,1,11,0,11

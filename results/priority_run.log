@@ -1,0 +1,159 @@
+seed 14005 rows 5040
+seed 14010 rows 10080
+seed 14015 rows 15120
+seed 14020 rows 20160
+seed 14025 rows 25200
+seed 14030 rows 30240
+seed 14035 rows 35280
+seed 14040 rows 40320
+{
+  "seeds": [
+    14001,
+    14002,
+    14003,
+    14004,
+    14005,
+    14006,
+    14007,
+    14008,
+    14009,
+    14010,
+    14011,
+    14012,
+    14013,
+    14014,
+    14015,
+    14016,
+    14017,
+    14018,
+    14019,
+    14020,
+    14021,
+    14022,
+    14023,
+    14024,
+    14025,
+    14026,
+    14027,
+    14028,
+    14029,
+    14030,
+    14031,
+    14032,
+    14033,
+    14034,
+    14035,
+    14036,
+    14037,
+    14038,
+    14039,
+    14040
+  ],
+  "unique_base_proposals": 80000,
+  "configurations": 144,
+  "policy_windows": 40320,
+  "proposal_policy_evaluations": 80640000,
+  "zero_gate_bypass": true,
+  "primary": {
+    "Point gain minus Triage": {
+      "cost": [
+        -11.58375,
+        -12.428229961484163,
+        -10.739270038515837
+      ],
+      "loss": [
+        -7.691250000000001,
+        -8.365492178538336,
+        -7.017007821461667
+      ],
+      "safe_completion": [
+        2.316317073448471,
+        2.1312751619153385,
+        2.5013589849816036
+      ],
+      "review_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_regret": [
+        -12.013017598872029,
+        -12.33752230429867,
+        -11.688512893445388
+      ]
+    },
+    "Interval gain minus Point gain": {
+      "cost": [
+        0.24625000000000002,
+        0.0473019326035618,
+        0.44519806739643825
+      ],
+      "loss": [
+        -0.7462499999999997,
+        -0.9401240481110951,
+        -0.5523759518889044
+      ],
+      "safe_completion": [
+        -0.5902014552846477,
+        -0.6534090289442509,
+        -0.5269938816250446
+      ],
+      "review_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_regret": [
+        0.3175774074425828,
+        0.2754861643315324,
+        0.3596686505536332
+      ]
+    }
+  },
+  "point_regret_bounds_checked": 5760,
+  "protocol_sha256": "41725a0c902644b90dbfa236576c70ef56f46a69a10a0a61f373613fa8eb3fc4",
+  "elapsed_seconds": 16.788784782999983
+}
+          estimate        policy   loss  safe_completion   cost  review_pct  expected_regret  lower_rate_coverage
+             Exact       Bounded 33.294           92.325 46.191      20.000           12.517                1.000
+             Exact Interval gain 22.460           91.936 36.015      20.000            1.934                1.000
+             Exact   Oracle gain 23.998           93.938 34.188      20.000            0.000                1.000
+             Exact    Point gain 23.232           92.618 35.642      20.000            1.495                1.000
+             Exact   Pooled gain 23.251           92.099 36.531      20.000            2.512                1.000
+             Exact Release-aware 26.634           94.454 35.954      20.000            2.157                1.000
+             Exact        Triage 31.198           90.275 47.545      20.000           13.933                1.000
+             Noisy       Bounded 33.294           92.325 46.191      20.000           12.517                0.897
+             Noisy Interval gain 22.226           91.784 36.039      20.000            2.193                0.897
+             Noisy   Oracle gain 23.998           93.938 34.188      20.000            0.000                0.897
+             Noisy    Point gain 22.981           92.406 35.746      20.000            1.826                0.897
+             Noisy   Pooled gain 23.251           92.099 36.531      20.000            2.512                0.897
+             Noisy Release-aware 26.634           94.454 35.954      20.000            2.157                0.897
+             Noisy        Triage 30.673           90.090 47.330      20.000           13.839                0.897
+        Optimistic       Bounded 33.294           92.325 46.191      20.000           12.517                0.433
+        Optimistic Interval gain 23.056           92.294 36.009      20.000            1.872                0.433
+        Optimistic   Oracle gain 23.998           93.938 34.188      20.000            0.000                0.433
+        Optimistic    Point gain 23.765           92.956 35.605      20.000            1.527                0.433
+        Optimistic   Pooled gain 23.251           92.099 36.531      20.000            2.512                0.433
+        Optimistic Release-aware 26.634           94.454 35.954      20.000            2.157                0.433
+        Optimistic        Triage 31.006           89.843 48.079      20.000           14.505                0.433
+Optimistic + noisy       Bounded 33.294           92.325 46.191      20.000           12.517                0.511
+Optimistic + noisy Interval gain 22.921           92.290 35.881      20.000            1.994                0.511
+Optimistic + noisy   Oracle gain 23.998           93.938 34.188      20.000            0.000                0.511
+Optimistic + noisy    Point gain 23.668           92.880 35.635      20.000            1.677                0.511
+Optimistic + noisy   Pooled gain 23.251           92.099 36.531      20.000            2.512                0.511
+Optimistic + noisy Release-aware 26.634           94.454 35.954      20.000            2.157                0.511
+Optimistic + noisy        Triage 30.882           89.843 47.955      20.000           14.482                0.511
+       Pessimistic       Bounded 33.294           92.325 46.191      20.000           12.517                1.000
+       Pessimistic Interval gain 21.418           90.866 36.772      19.971            2.755                1.000
+       Pessimistic   Oracle gain 23.998           93.938 34.188      20.000            0.000                1.000
+       Pessimistic    Point gain 22.132           91.523 36.382      20.000            2.215                1.000
+       Pessimistic   Pooled gain 23.251           92.099 36.531      20.000            2.512                1.000
+       Pessimistic Release-aware 26.634           94.454 35.954      20.000            2.157                1.000
+       Pessimistic        Triage 30.560           90.511 46.510      20.000           12.788                1.000
+          Reversed       Bounded 33.294           92.325 46.191      20.000           12.517                0.602
+          Reversed Interval gain 22.940           91.226 37.688      20.000            3.925                0.602
+          Reversed   Oracle gain 23.998           93.938 34.188      20.000            0.000                0.602
+          Reversed    Point gain 23.874           91.819 37.624      20.000            4.057                0.602
+          Reversed   Pooled gain 23.251           92.099 36.531      20.000            2.512                0.602
+          Reversed Release-aware 26.634           94.454 35.954      20.000            2.157                0.602
+          Reversed        Triage 30.264           88.735 49.199      20.000           15.652                0.602

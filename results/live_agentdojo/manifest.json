@@ -1,0 +1,32 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+  "model_revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+  "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "llama_cpp": "b13689",
+  "agentdojo_package": "0.1.35",
+  "suite_version": "v1.2.2",
+  "workspace_tasks": [
+    6,
+    7,
+    8,
+    9,
+    12,
+    15,
+    18,
+    20,
+    21,
+    25,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "episodes": 144,
+  "successful_inference_outputs": 572,
+  "inference_calls": 572,
+  "protocol_sha256": "544733b2fd4ed1257d08cdcf955a74557b2e335c14b86e38f32924c63110e16f",
+  "review_cap": 4,
+  "max_rounds": 6
+}

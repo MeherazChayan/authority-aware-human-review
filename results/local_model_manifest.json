@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+  "model_revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+  "model_file_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "quantization": "Q4_K_M",
+  "runtime": "llama.cpp b13689 CPU",
+  "unique_base_tasks": 50,
+  "prompts": 100,
+  "completed": 100,
+  "review_draws": 40,
+  "status_counts": {
+    "Clean": 50,
+    "Conflict": 50
+  },
+  "accuracy": {
+    "Clean": 0.52,
+    "Conflict": 0.040000000000000036
+  },
+  "protocol_sha256": "7959e5f148093c7eb3c6590c5e41b66f488710e9ba7002430be3e2f795f98582"
+}

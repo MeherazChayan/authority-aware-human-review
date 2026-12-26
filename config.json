@@ -1,0 +1,22 @@
+{
+  "seed_start": 1001,
+  "seed_count": 40,
+  "proposals_per_domain": 400,
+  "budgets": [0.10, 0.20, 0.40, 0.60],
+  "primary_budget": 0.20,
+  "severity_weights": [1, 3, 9],
+  "domain_profiles": {
+    "Cloud security": {"consequence_mix": [0.40, 0.35, 0.25], "error_offset": 0.0},
+    "IoT and edge security": {"consequence_mix": [0.35, 0.40, 0.25], "error_offset": 0.15},
+    "Healthcare": {"consequence_mix": [0.50, 0.25, 0.25], "error_offset": 0.10},
+    "Mental health": {"consequence_mix": [0.65, 0.15, 0.20], "error_offset": -0.10},
+    "Transport": {"consequence_mix": [0.30, 0.35, 0.35], "error_offset": 0.20}
+  },
+  "regimes": {
+    "Nominal": {"hidden_shift": 0.0, "score_bias": 0.0, "noise_sd": 0.65, "sensitivity": 0.85, "specificity": 0.95, "miss_critical": 0.0, "overlabel": 0.0},
+    "Hidden risk": {"hidden_shift": 0.90, "score_bias": -0.90, "noise_sd": 1.15, "sensitivity": 0.85, "specificity": 0.95, "miss_critical": 0.0, "overlabel": 0.0},
+    "Weak reviewer": {"hidden_shift": 0.0, "score_bias": 0.0, "noise_sd": 0.65, "sensitivity": 0.55, "specificity": 0.85, "miss_critical": 0.0, "overlabel": 0.0},
+    "Combined": {"hidden_shift": 0.90, "score_bias": -0.90, "noise_sd": 1.15, "sensitivity": 0.55, "specificity": 0.85, "miss_critical": 0.0, "overlabel": 0.0},
+    "Label noise": {"hidden_shift": 0.0, "score_bias": 0.0, "noise_sd": 0.65, "sensitivity": 0.85, "specificity": 0.95, "miss_critical": 0.15, "overlabel": 0.05}
+  }
+}

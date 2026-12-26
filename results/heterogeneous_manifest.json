@@ -1,0 +1,41 @@
+{
+  "development_scenarios": 720,
+  "test_scenarios": 1440,
+  "proposal_policy_evaluations": 1296000,
+  "primary_differences": {
+    "cost": [
+      -3.7399999999999998,
+      -7.509271665547693,
+      0.02927166554769345
+    ],
+    "loss": [
+      -6.583333333333331,
+      -9.784789722460518,
+      -3.381876944206144
+    ],
+    "safe_completion": [
+      -2.5404943030441336,
+      -3.3186038539327183,
+      -1.762384752155549
+    ],
+    "wait": [
+      -0.17475482708164827,
+      -0.21684477466106855,
+      -0.132664879502228
+    ]
+  },
+  "selected_counts": {
+    "Reviewer-aware": 19,
+    "Pooled gain": 16,
+    "EDF": 1
+  },
+  "globally_selected": "Reviewer-aware",
+  "selection_test_mean": 56.118125,
+  "fixed_test_mean": 56.06798611111111,
+  "selection_minus_fixed": [
+    0.05013888888888936,
+    -0.10395829727721316,
+    0.20423607505499186
+  ],
+  "protocol_sha256": "ccdde9513967c1751e54991f224fa457aeee1974de5eb64ca9a7cdc4ba3a6939"
+}

@@ -1,0 +1,5 @@
+HAIID replay verified: 2784 policy batches, 696 optimal constrained allocations; loss ceilings and completion bounds satisfied.
+Qwen verified 24 episodes and protected approval invariant.
+SmolLM2 verified 24 episodes and protected approval invariant.
+Qwen verified four full-description clean diagnostic episodes.
+SmolLM2 verified four full-description clean diagnostic episodes.

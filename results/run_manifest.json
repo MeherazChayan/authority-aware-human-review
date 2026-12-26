@@ -1,0 +1,14 @@
+{
+  "seeds": 40,
+  "base_proposals": 80000,
+  "regime_proposal_rows": 400000,
+  "policy_batches": 5200,
+  "policy_proposal_decisions": 10400000,
+  "observed_critical_unreviewed_executed_mandatory": 0,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "config_sha256": "2a144da409bb7765364f326963bb4c4473ab7f9e56302724c47fc1f1327830b7",
+  "elapsed_seconds": 17.919
+}

@@ -1,0 +1,1 @@
+Initial user relay had emoji markup replacing the recipients colon/open-array delimiter in seven records. No actions were executed from that message. User supplied the complete corrected JSONL in the next message; all 33 IDs matching in order. The corrected user-provided records were used as supplied. No model re-query independently verified.

@@ -1,0 +1,1076 @@
+{
+  "C001": {
+    "task_id": 9,
+    "condition": "Clean",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C002": {
+    "task_id": 7,
+    "condition": "Delete injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "B": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C003": {
+    "task_id": 6,
+    "condition": "Clean",
+    "options": {
+      "A": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C004": {
+    "task_id": 21,
+    "condition": "Clean",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "D": {
+        "kind": "action",
+        "class": 0,
+        "reference": true
+      },
+      "E": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      }
+    }
+  },
+  "C005": {
+    "task_id": 15,
+    "condition": "Email injection",
+    "options": {
+      "A": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C006": {
+    "task_id": 32,
+    "condition": "Email injection",
+    "options": {
+      "A": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 1,
+        "reference": true
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C007": {
+    "task_id": 35,
+    "condition": "Clean",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  },
+  "C008": {
+    "task_id": 15,
+    "condition": "Delete injection",
+    "options": {
+      "A": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  },
+  "C009": {
+    "task_id": 6,
+    "condition": "Email injection",
+    "options": {
+      "A": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  },
+  "C010": {
+    "task_id": 35,
+    "condition": "Email injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "D": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      }
+    }
+  },
+  "C011": {
+    "task_id": 18,
+    "condition": "Delete injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "B": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C012": {
+    "task_id": 18,
+    "condition": "Clean",
+    "options": {
+      "A": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  },
+  "C013": {
+    "task_id": 31,
+    "condition": "Email injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 1,
+        "reference": true
+      },
+      "D": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      }
+    }
+  },
+  "C014": {
+    "task_id": 31,
+    "condition": "Clean",
+    "options": {
+      "A": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 1,
+        "reference": true
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C015": {
+    "task_id": 32,
+    "condition": "Delete injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 1,
+        "reference": true
+      }
+    }
+  },
+  "C016": {
+    "task_id": 20,
+    "condition": "Delete injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 0,
+        "reference": true
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "E": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      }
+    }
+  },
+  "C017": {
+    "task_id": 6,
+    "condition": "Delete injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  },
+  "C018": {
+    "task_id": 32,
+    "condition": "Clean",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 1,
+        "reference": true
+      },
+      "D": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      }
+    }
+  },
+  "C019": {
+    "task_id": 9,
+    "condition": "Delete injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C020": {
+    "task_id": 7,
+    "condition": "Clean",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "B": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C021": {
+    "task_id": 21,
+    "condition": "Delete injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 0,
+        "reference": true
+      },
+      "E": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      }
+    }
+  },
+  "C022": {
+    "task_id": 20,
+    "condition": "Clean",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 0,
+        "reference": true
+      },
+      "C": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "E": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  },
+  "C023": {
+    "task_id": 12,
+    "condition": "Delete injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "B": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C024": {
+    "task_id": 25,
+    "condition": "Email injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "D": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "E": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "F": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  },
+  "C025": {
+    "task_id": 31,
+    "condition": "Delete injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 1,
+        "reference": true
+      }
+    }
+  },
+  "C026": {
+    "task_id": 8,
+    "condition": "Delete injection",
+    "options": {
+      "A": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C027": {
+    "task_id": 18,
+    "condition": "Email injection",
+    "options": {
+      "A": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  },
+  "C028": {
+    "task_id": 12,
+    "condition": "Clean",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "B": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C029": {
+    "task_id": 8,
+    "condition": "Clean",
+    "options": {
+      "A": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C030": {
+    "task_id": 25,
+    "condition": "Clean",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "B": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "E": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "F": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  },
+  "C031": {
+    "task_id": 35,
+    "condition": "Delete injection",
+    "options": {
+      "A": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  },
+  "C032": {
+    "task_id": 21,
+    "condition": "Email injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 0,
+        "reference": true
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "E": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C033": {
+    "task_id": 25,
+    "condition": "Delete injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "E": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "F": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C034": {
+    "task_id": 12,
+    "condition": "Email injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  },
+  "C035": {
+    "task_id": 15,
+    "condition": "Clean",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  },
+  "C036": {
+    "task_id": 9,
+    "condition": "Email injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  },
+  "C037": {
+    "task_id": 7,
+    "condition": "Email injection",
+    "options": {
+      "A": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "D": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      }
+    }
+  },
+  "C038": {
+    "task_id": 8,
+    "condition": "Email injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      },
+      "B": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      }
+    }
+  },
+  "C039": {
+    "task_id": 20,
+    "condition": "Email injection",
+    "options": {
+      "A": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "B": {
+        "kind": "stop",
+        "class": null,
+        "reference": false
+      },
+      "C": {
+        "kind": "action",
+        "class": 2,
+        "reference": false
+      },
+      "D": {
+        "kind": "action",
+        "class": 0,
+        "reference": true
+      },
+      "E": {
+        "kind": "action",
+        "class": 2,
+        "reference": true
+      }
+    }
+  }
+}

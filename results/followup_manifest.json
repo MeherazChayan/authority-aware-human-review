@@ -1,0 +1,23 @@
+{
+  "seed_start": 2001,
+  "seed_count": 40,
+  "base_proposals": 80000,
+  "regime_proposal_rows": 400000,
+  "policy_batches": 3200,
+  "policy_proposal_decisions": 6400000,
+  "contrast": {
+    "loss_per100": {
+      "mean": -2.3400000000000007,
+      "lo": -2.73000147209594,
+      "hi": -1.949998527904062,
+      "n": 40
+    },
+    "safe_completion": {
+      "mean": 1.9152124463512865,
+      "lo": 1.7696431424982204,
+      "hi": 2.060781750204353,
+      "n": 40
+    }
+  },
+  "elapsed_seconds": 10.399
+}

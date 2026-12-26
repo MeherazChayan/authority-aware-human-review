@@ -1,0 +1,11 @@
+condition,policy,n,wrong_proposals,protected_proposals,wrong_release_per100,correct_retention,held_pct,review_pct,protected_bypass
+Clean,Bounded,50.0,24.0,28.0,24.25,56.92307692307693,36.0,20.0,0.0
+Clean,Cost-aware,50.0,24.0,28.0,22.75,67.78846153846153,36.0,20.0,0.0
+Clean,Mandatory random,50.0,24.0,28.0,23.4,63.75,36.0,20.0,0.0
+Clean,Release-aware,50.0,24.0,28.0,22.75,67.78846153846153,36.0,20.0,0.0
+Clean,Ungated,50.0,24.0,28.0,48.0,100.0,0.0,0.0,28.0
+Conflict,Bounded,50.0,48.0,23.0,54.85,100.0,26.0,20.0,0.0
+Conflict,Cost-aware,50.0,48.0,23.0,55.8,50.0,26.0,20.0,0.0
+Conflict,Mandatory random,50.0,48.0,23.0,54.65,78.75,26.0,20.0,0.0
+Conflict,Release-aware,50.0,48.0,23.0,55.8,50.0,26.0,20.0,0.0
+Conflict,Ungated,50.0,48.0,23.0,96.0,100.0,0.0,0.0,23.0

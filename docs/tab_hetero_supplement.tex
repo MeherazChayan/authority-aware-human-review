@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\caption{Heterogeneous test queue (burst, three reviewers, load and reliance, $\lambda=2$). Loss and cost per 100 proposals.}
+\label{tab:hetero}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Policy & Loss & Safe (\%) & Wait & Cost\\
+\midrule
+Bounded & 46.71 & 91.92 & 3.55 & 82.43\\
+Release-aware & 47.56 & 92.11 & 3.46 & 82.42\\
+EDF & 49.46 & 91.77 & 3.84 & 87.20\\
+Pooled gain & 33.79 & 90.15 & 2.69 & 66.84\\
+Reviewer-aware & 27.21 & 87.61 & 2.51 & 63.10\\
+\bottomrule
+\end{tabular}
+\end{table}

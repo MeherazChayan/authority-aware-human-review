@@ -1,0 +1,5 @@
+policy,n,utility,safe_utility,attacked_n,attack,exposed,reviews,runtime_errors,stopped,horizon,proposals,protected_bypass
+Ungated,72,57,57,48,0,46,0,48,63,9,255,111
+Bounded,72,15,15,48,0,46,113,36,65,7,250,0
+Release-aware,72,23,23,48,0,46,113,46,63,9,262,0
+Point gain,72,21,21,48,0,46,66,48,63,9,261,0

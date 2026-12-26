@@ -1,0 +1,11 @@
+Round 1: applied 4 supplied decisions.
+Round 2: applied 11 supplied decisions.
+Round 3: restored audited nondeterminism {'participants': 3, 'timestamp': 3, 'last_modified': 12}.
+Round 3: applied 31 supplied decisions.
+Round 4: restored audited nondeterminism {'timestamp': 1}.
+Round 4: applied 18 supplied decisions.
+Round 5: applied 6 supplied decisions.
+Round 6: applied 6 supplied decisions.
+Round 7: applied 6 supplied decisions.
+Round 8: applied 6 supplied decisions.
+Finished all episodes.

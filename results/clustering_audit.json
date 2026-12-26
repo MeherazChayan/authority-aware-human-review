@@ -1,0 +1,144 @@
+[
+  {
+    "figure": "loss_heatmap_clustered.pdf",
+    "method": "average-linkage Euclidean on unrounded mean loss rows; columns not clustered",
+    "rows": [
+      "Nominal",
+      "Hidden risk",
+      "Weak reviewer",
+      "Combined",
+      "Label noise"
+    ],
+    "columns": [
+      "Uncertainty",
+      "Consequence",
+      "Risk-ranked",
+      "Mandatory random",
+      "Bounded"
+    ],
+    "values": [
+      [
+        43.0825,
+        39.23375,
+        33.515,
+        26.65625,
+        27.623749999999998
+      ],
+      [
+        86.1,
+        52.82375,
+        61.0825,
+        30.84125,
+        31.87625
+      ],
+      [
+        53.93375000000001,
+        51.6875,
+        47.7275,
+        39.11,
+        42.001250000000006
+      ],
+      [
+        95.435,
+        74.45750000000001,
+        79.23125,
+        52.475,
+        55.56875
+      ],
+      [
+        44.1925,
+        43.53625000000001,
+        37.0825,
+        32.76875,
+        33.56125
+      ]
+    ],
+    "pdf_row_order": [
+      "Combined",
+      "Hidden risk",
+      "Label noise",
+      "Nominal",
+      "Weak reviewer"
+    ],
+    "normalised_pdf_branch_heights": [
+      0.16838205592177716,
+      0.3989251795819775,
+      0.7186576501037902,
+      1.0
+    ],
+    "normalised_recomputed_branch_heights": [
+      0.16838183980303068,
+      0.3989293947139013,
+      0.7185864491201711,
+      1.0
+    ]
+  },
+  {
+    "figure": "followup_heatmap_clustered.pdf",
+    "method": "average-linkage Euclidean on unrounded mean loss rows; columns not clustered",
+    "rows": [
+      "Nominal",
+      "Hidden risk",
+      "Weak reviewer",
+      "Combined",
+      "Label noise"
+    ],
+    "columns": [
+      "Risk-ranked",
+      "Mandatory random",
+      "Bounded",
+      "Release-aware"
+    ],
+    "values": [
+      [
+        32.5875,
+        26.1,
+        26.988750000000003,
+        24.64875
+      ],
+      [
+        60.4125,
+        30.465,
+        31.32,
+        29.08125
+      ],
+      [
+        46.38375,
+        38.1375,
+        41.00625,
+        34.48125
+      ],
+      [
+        77.61625000000001,
+        51.15375,
+        54.14625000000001,
+        47.62125
+      ],
+      [
+        36.4925,
+        32.480000000000004,
+        33.14125,
+        31.25125
+      ]
+    ],
+    "pdf_row_order": [
+      "Weak reviewer",
+      "Hidden risk",
+      "Label noise",
+      "Nominal",
+      "Combined"
+    ],
+    "normalised_pdf_branch_heights": [
+      0.24219107497329792,
+      0.4023261723277057,
+      0.4769001176269025,
+      1.0
+    ],
+    "normalised_recomputed_branch_heights": [
+      0.2422999754389167,
+      0.4022381127215181,
+      0.4769606539133804,
+      1.0
+    ]
+  }
+]

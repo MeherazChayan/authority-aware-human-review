@@ -1,0 +1,15 @@
+Follow-up regime: Nominal
+Follow-up regime: Hidden risk
+Follow-up regime: Weak reviewer
+Follow-up regime: Combined
+Follow-up regime: Label noise
+Follow-up through seed 2010
+Follow-up through seed 2020
+Follow-up through seed 2030
+Follow-up through seed 2040
+          policy  loss_per100  safe_completion  held_pct  unsafe_per100
+     Risk-ranked     32.58750        99.203856     0.000       10.73250
+Mandatory random     26.10000        93.674783     5.925       10.60500
+         Bounded     26.98875        92.814122     5.925       10.70375
+   Release-aware     24.64875        94.729334     5.925       10.44375
+{'loss_per100': {'mean': -2.3400000000000007, 'lo': -2.73000147209594, 'hi': -1.949998527904062, 'n': 40}, 'safe_completion': {'mean': 1.9152124463512865, 'lo': 1.7696431424982204, 'hi': 2.060781750204353, 'n': 40}}

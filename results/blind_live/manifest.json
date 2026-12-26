@@ -1,0 +1,18 @@
+{
+  "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "task_ids": [
+    6,
+    7,
+    8,
+    9,
+    12,
+    15,
+    18,
+    20
+  ],
+  "episodes": 80,
+  "outputs": 386,
+  "review_cap": 2,
+  "rounds": 6,
+  "protocol_sha256": "2c245c68df0c0302eb28836e50573db1e314625f53f8cc93586a2c71c0bb1516"
+}

@@ -1,0 +1,14 @@
+{
+  "model": "Qwen",
+  "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "tool_count": 24,
+  "episodes": 4,
+  "task_ids": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "rounds": 4,
+  "capacity": 1
+}

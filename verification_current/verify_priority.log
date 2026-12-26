@@ -1,0 +1,1 @@
+PASS: 40,320 windows; 1,008 aggregate rows; both primary paired intervals; capacities; zero protected unapproved executions; oracle expected-cost regret; 5,760 recorded regret bounds; 500 exhaustive small-instance checks of selection, identity, monotonicity, uncertainty corners, and regret.

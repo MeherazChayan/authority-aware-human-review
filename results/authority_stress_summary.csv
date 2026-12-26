@@ -1,0 +1,577 @@
+label,reviewer,estimate,cost_profile,gate,budget,policy,loss,safe_completion,cost,bypass,noncritical_hold,review_pct,observed_bypass
+Correct,Baseline,Noisy,Critical costly,Observed,0.2,Bounded,33.28125,92.33440346339376,59.09625,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Critical costly,Observed,0.2,Learned gain,26.066250000000004,94.62858845903702,44.15625,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Critical costly,Observed,0.2,Oracle gain,25.18125,94.95210978667403,42.18125,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Critical costly,Observed,0.2,Point gain,25.785000000000004,94.60329576797841,43.9525,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Critical costly,Observed,0.2,Pooled gain,26.25,94.49621541978382,44.7725,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Critical costly,Observed,0.2,Release-aware,26.463749999999997,94.57046664240319,44.74875,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Critical costly,Observed,0.4,Bounded,27.191250000000004,97.33653894781649,34.22,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Critical costly,Observed,0.4,Learned gain,22.182499999999997,96.06121166252201,33.41875,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Critical costly,Observed,0.4,Oracle gain,21.42125,96.64797806679402,30.96875,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Critical costly,Observed,0.4,Point gain,22.12125,96.01237012424298,33.54625,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Critical costly,Observed,0.4,Pooled gain,25.1675,96.92842628008684,33.371249999999996,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Critical costly,Observed,0.4,Release-aware,27.191250000000004,97.33653894781649,34.22,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Critical costly,Union,0.2,Bounded,31.07125,84.4597890305582,72.28999999999999,0.0,5.868729887723434,20.0,0.0
+Correct,Baseline,Noisy,Critical costly,Union,0.2,Learned gain,21.307499999999997,88.19173399693224,56.9625,0.0,2.459759733850238,20.0,0.0
+Correct,Baseline,Noisy,Critical costly,Union,0.2,Oracle gain,23.0025,87.50254394764544,49.07625,0.0,9.544015311493572,20.0,0.0
+Correct,Baseline,Noisy,Critical costly,Union,0.2,Point gain,21.26125,88.18998615710206,56.7675,0.0,2.5624189427101998,20.0,0.0
+Correct,Baseline,Noisy,Critical costly,Union,0.2,Pooled gain,21.39125,88.11873028172158,57.628750000000004,0.0,2.1960911164670454,20.0,0.0
+Correct,Baseline,Noisy,Critical costly,Union,0.2,Release-aware,21.39125,88.11873028172158,57.628750000000004,0.0,2.1960911164670454,20.0,0.0
+Correct,Baseline,Noisy,Critical costly,Union,0.4,Bounded,28.630000000000003,97.3796400654575,35.441250000000004,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Critical costly,Union,0.4,Learned gain,22.9025,95.72186982913675,34.71125,0.0,0.3628675275683795,40.0,0.0
+Correct,Baseline,Noisy,Critical costly,Union,0.4,Oracle gain,22.526249999999997,96.40748522368803,32.34625,0.0,0.2310231940622492,40.0,0.0
+Correct,Baseline,Noisy,Critical costly,Union,0.4,Point gain,22.673750000000002,95.65769700400655,34.652499999999996,0.0,0.42663831189645735,40.0,0.0
+Correct,Baseline,Noisy,Critical costly,Union,0.4,Pooled gain,25.7625,96.80962806223093,34.28625,0.0,0.0826547917100682,40.0,0.0
+Correct,Baseline,Noisy,Critical costly,Union,0.4,Release-aware,28.630000000000003,97.3796400654575,35.441250000000004,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Equal,Observed,0.2,Bounded,33.28125,92.33440346339376,46.18875,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Equal,Observed,0.2,Learned gain,22.916249999999998,92.56759579426804,35.43125,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Equal,Observed,0.2,Oracle gain,23.625,94.17413416374292,33.435,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Equal,Observed,0.2,Point gain,22.71,92.5739813166961,35.214999999999996,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Equal,Observed,0.2,Pooled gain,22.8825,92.24095569220609,35.947500000000005,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Equal,Observed,0.2,Release-aware,26.463749999999997,94.57046664240319,35.60625,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Equal,Observed,0.4,Bounded,27.191250000000004,97.33653894781649,31.673750000000002,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Equal,Observed,0.4,Learned gain,18.5275,94.19542072691827,28.3,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Equal,Observed,0.4,Oracle gain,17.455,95.06285192712694,25.767500000000002,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Equal,Observed,0.4,Point gain,18.67875,94.28011900151503,28.308749999999996,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Equal,Observed,0.4,Pooled gain,22.07875,95.67559880645165,29.358749999999997,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Equal,Observed,0.4,Release-aware,27.191250000000004,97.33653894781649,31.673750000000002,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Equal,Union,0.2,Bounded,31.07125,84.4597890305582,57.24125,0.0,5.868729887723434,20.0,0.0
+Correct,Baseline,Noisy,Equal,Union,0.2,Learned gain,20.861250000000002,87.86938785557156,41.291250000000005,0.0,2.592431768170659,20.0,0.0
+Correct,Baseline,Noisy,Equal,Union,0.2,Oracle gain,20.44,88.47234100375832,39.855000000000004,0.0,1.2622226274493806,20.0,0.0
+Correct,Baseline,Noisy,Equal,Union,0.2,Point gain,20.71875,87.61074351087886,41.583749999999995,0.0,2.7595057664385703,20.0,0.0
+Correct,Baseline,Noisy,Equal,Union,0.2,Pooled gain,20.195,86.99283300761036,42.1,0.0,2.4913964697444784,20.0,0.0
+Correct,Baseline,Noisy,Equal,Union,0.2,Release-aware,21.39125,88.11873028172158,41.40125,0.0,2.1960911164670454,20.0,0.0
+Correct,Baseline,Noisy,Equal,Union,0.4,Bounded,28.630000000000003,97.3796400654575,33.040000000000006,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Equal,Union,0.4,Learned gain,18.565,93.34368641175826,29.7725,0.0,0.9205648107057458,40.0,0.0
+Correct,Baseline,Noisy,Equal,Union,0.4,Oracle gain,18.11375,94.67848357849503,27.07375,0.0,0.11463669573854456,40.0,0.0
+Correct,Baseline,Noisy,Equal,Union,0.4,Point gain,18.6875,93.4284829893638,29.752499999999998,0.0,0.9917757054250048,40.0,0.0
+Correct,Baseline,Noisy,Equal,Union,0.4,Pooled gain,22.0075,94.90828337081602,30.580000000000002,0.0,0.40184611410064947,40.0,0.0
+Correct,Baseline,Noisy,Equal,Union,0.4,Release-aware,28.630000000000003,97.3796400654575,33.040000000000006,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Optional costly,Observed,0.2,Bounded,33.28125,92.33440346339376,39.735,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Optional costly,Observed,0.2,Learned gain,18.026249999999997,87.94844957242748,28.6475,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Optional costly,Observed,0.2,Oracle gain,18.5025,89.77820221129068,27.422500000000003,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Optional costly,Observed,0.2,Point gain,18.41,88.319009954498,28.675,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Optional costly,Observed,0.2,Pooled gain,17.72125,87.37072650384142,28.89375,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Optional costly,Observed,0.2,Release-aware,26.463749999999997,94.57046664240319,31.035000000000004,0.0,0.0,20.0,0.0
+Correct,Baseline,Noisy,Optional costly,Observed,0.4,Bounded,27.191250000000004,97.33653894781649,30.578750000000003,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Optional costly,Observed,0.4,Learned gain,14.97875,91.39439829287214,23.55875,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Optional costly,Observed,0.4,Oracle gain,14.34875,92.31779399157547,21.958750000000002,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Optional costly,Observed,0.4,Point gain,15.3375,91.59080153684155,23.845,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Optional costly,Observed,0.4,Pooled gain,17.0325,92.55190989839393,25.08125,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Optional costly,Observed,0.4,Release-aware,27.191250000000004,97.33653894781649,30.578750000000003,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Optional costly,Union,0.2,Bounded,31.07125,84.4597890305582,53.84375,0.0,5.868729887723434,20.0,0.0
+Correct,Baseline,Noisy,Optional costly,Union,0.2,Learned gain,16.925,83.4959116221311,36.17125,0.0,3.832973701685417,20.0,0.0
+Correct,Baseline,Noisy,Optional costly,Union,0.2,Oracle gain,17.982499999999998,86.21269652871632,30.70625,0.0,0.20767752498357672,20.0,0.0
+Correct,Baseline,Noisy,Optional costly,Union,0.2,Point gain,17.27,83.73493426366544,36.28875,0.0,3.8618319972675934,20.0,0.0
+Correct,Baseline,Noisy,Optional costly,Union,0.2,Pooled gain,16.31,82.37091666931909,36.46375,0.0,3.7961123856495553,20.0,0.0
+Correct,Baseline,Noisy,Optional costly,Union,0.2,Release-aware,21.39125,88.11873028172158,34.435,0.0,2.1960911164670454,20.0,0.0
+Correct,Baseline,Noisy,Optional costly,Union,0.4,Bounded,28.630000000000003,97.3796400654575,32.235,0.0,0.0,40.0,0.0
+Correct,Baseline,Noisy,Optional costly,Union,0.4,Learned gain,14.576249999999998,89.73272114163498,26.892500000000002,0.0,1.8059566413186303,40.0,0.0
+Correct,Baseline,Noisy,Optional costly,Union,0.4,Oracle gain,14.3375,91.46762646972374,23.31125,0.0,0.08929687165934344,40.0,0.0
+Correct,Baseline,Noisy,Optional costly,Union,0.4,Point gain,14.955000000000002,89.88584069112298,27.3025,0.0,1.9563531689367601,40.0,0.0
+Correct,Baseline,Noisy,Optional costly,Union,0.4,Pooled gain,16.68125,90.97071621816566,27.60625,0.0,1.2368716250115304,40.0,0.0
+Correct,Baseline,Noisy,Optional costly,Union,0.4,Release-aware,28.630000000000003,97.3796400654575,32.235,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Critical costly,Observed,0.2,Bounded,33.28125,92.33440346339376,59.09625,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Critical costly,Observed,0.2,Learned gain,25.57125,94.71764360575654,43.36125,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Critical costly,Observed,0.2,Oracle gain,25.18125,94.95210978667403,42.18125,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Critical costly,Observed,0.2,Point gain,26.97,94.26628890174155,46.260000000000005,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Critical costly,Observed,0.2,Pooled gain,26.25,94.49621541978382,44.7725,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Critical costly,Observed,0.2,Release-aware,26.463749999999997,94.57046664240319,44.74875,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Critical costly,Observed,0.4,Bounded,27.191250000000004,97.33653894781649,34.22,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Critical costly,Observed,0.4,Learned gain,22.1275,96.25753590550458,32.765,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Critical costly,Observed,0.4,Oracle gain,21.42125,96.64797806679402,30.96875,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Critical costly,Observed,0.4,Point gain,26.91625,97.17782307249374,34.25875,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Critical costly,Observed,0.4,Pooled gain,25.1675,96.92842628008684,33.371249999999996,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Critical costly,Observed,0.4,Release-aware,27.191250000000004,97.33653894781649,34.22,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Critical costly,Union,0.2,Bounded,31.07125,84.4597890305582,72.28999999999999,0.0,5.868729887723434,20.0,0.0
+Correct,Baseline,Reversed,Critical costly,Union,0.2,Learned gain,21.08625,88.26300591212133,56.4825,0.0,2.476700456171155,20.0,0.0
+Correct,Baseline,Reversed,Critical costly,Union,0.2,Oracle gain,23.0025,87.50254394764544,49.07625,0.0,9.544015311493572,20.0,0.0
+Correct,Baseline,Reversed,Critical costly,Union,0.2,Point gain,21.947499999999998,87.95740494184034,58.83624999999999,0.0,2.0580432567488756,20.0,0.0
+Correct,Baseline,Reversed,Critical costly,Union,0.2,Pooled gain,21.39125,88.11873028172158,57.628750000000004,0.0,2.1960911164670454,20.0,0.0
+Correct,Baseline,Reversed,Critical costly,Union,0.2,Release-aware,21.39125,88.11873028172158,57.628750000000004,0.0,2.1960911164670454,20.0,0.0
+Correct,Baseline,Reversed,Critical costly,Union,0.4,Bounded,28.630000000000003,97.3796400654575,35.441250000000004,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Critical costly,Union,0.4,Learned gain,22.677500000000002,95.93266459909087,33.88125,0.0,0.37455584767915945,40.0,0.0
+Correct,Baseline,Reversed,Critical costly,Union,0.4,Oracle gain,22.526249999999997,96.40748522368803,32.34625,0.0,0.2310231940622492,40.0,0.0
+Correct,Baseline,Reversed,Critical costly,Union,0.4,Point gain,27.732499999999998,97.14060605574028,35.2325,0.0,0.016968515691746268,40.0,0.0
+Correct,Baseline,Reversed,Critical costly,Union,0.4,Pooled gain,25.7625,96.80962806223093,34.28625,0.0,0.0826547917100682,40.0,0.0
+Correct,Baseline,Reversed,Critical costly,Union,0.4,Release-aware,28.630000000000003,97.3796400654575,35.441250000000004,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Equal,Observed,0.2,Bounded,33.28125,92.33440346339376,46.18875,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Equal,Observed,0.2,Learned gain,22.70625,92.75327673598292,34.90875,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Equal,Observed,0.2,Oracle gain,23.625,94.17413416374292,33.435,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Equal,Observed,0.2,Point gain,23.79375,91.8489424057079,37.51875,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Equal,Observed,0.2,Pooled gain,22.8825,92.24095569220609,35.947500000000005,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Equal,Observed,0.2,Release-aware,26.463749999999997,94.57046664240319,35.60625,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Equal,Observed,0.4,Bounded,27.191250000000004,97.33653894781649,31.673750000000002,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Equal,Observed,0.4,Learned gain,18.625,94.55615369851816,27.79,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Equal,Observed,0.4,Oracle gain,17.455,95.06285192712694,25.767500000000002,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Equal,Observed,0.4,Point gain,25.23375,96.39673365264208,31.298750000000002,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Equal,Observed,0.4,Pooled gain,22.07875,95.67559880645165,29.358749999999997,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Equal,Observed,0.4,Release-aware,27.191250000000004,97.33653894781649,31.673750000000002,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Equal,Union,0.2,Bounded,31.07125,84.4597890305582,57.24125,0.0,5.868729887723434,20.0,0.0
+Correct,Baseline,Reversed,Equal,Union,0.2,Learned gain,20.49125,87.82368913005229,40.99875,0.0,2.623152281098301,20.0,0.0
+Correct,Baseline,Reversed,Equal,Union,0.2,Oracle gain,20.44,88.47234100375832,39.855000000000004,0.0,1.2622226274493806,20.0,0.0
+Correct,Baseline,Reversed,Equal,Union,0.2,Point gain,20.48375,86.3974519434631,43.39125,0.0,2.3496116361936985,20.0,0.0
+Correct,Baseline,Reversed,Equal,Union,0.2,Pooled gain,20.195,86.99283300761036,42.1,0.0,2.4913964697444784,20.0,0.0
+Correct,Baseline,Reversed,Equal,Union,0.2,Release-aware,21.39125,88.11873028172158,41.40125,0.0,2.1960911164670454,20.0,0.0
+Correct,Baseline,Reversed,Equal,Union,0.4,Bounded,28.630000000000003,97.3796400654575,33.040000000000006,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Equal,Union,0.4,Learned gain,18.48375,93.73113112874378,29.03875,0.0,0.9177091975128849,40.0,0.0
+Correct,Baseline,Reversed,Equal,Union,0.4,Oracle gain,18.11375,94.67848357849503,27.07375,0.0,0.11463669573854456,40.0,0.0
+Correct,Baseline,Reversed,Equal,Union,0.4,Point gain,25.02375,95.70668401628205,32.25125,0.0,0.16754624843793603,40.0,0.0
+Correct,Baseline,Reversed,Equal,Union,0.4,Pooled gain,22.0075,94.90828337081602,30.580000000000002,0.0,0.40184611410064947,40.0,0.0
+Correct,Baseline,Reversed,Equal,Union,0.4,Release-aware,28.630000000000003,97.3796400654575,33.040000000000006,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Optional costly,Observed,0.2,Bounded,33.28125,92.33440346339376,39.735,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Optional costly,Observed,0.2,Learned gain,18.06625,88.22312742790487,28.41875,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Optional costly,Observed,0.2,Oracle gain,18.5025,89.77820221129068,27.422500000000003,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Optional costly,Observed,0.2,Point gain,18.57375,86.91437030952969,30.20875,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Optional costly,Observed,0.2,Pooled gain,17.72125,87.37072650384142,28.89375,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Optional costly,Observed,0.2,Release-aware,26.463749999999997,94.57046664240319,31.035000000000004,0.0,0.0,20.0,0.0
+Correct,Baseline,Reversed,Optional costly,Observed,0.4,Bounded,27.191250000000004,97.33653894781649,30.578750000000003,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Optional costly,Observed,0.4,Learned gain,15.005,91.8749204263011,23.19,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Optional costly,Observed,0.4,Oracle gain,14.34875,92.31779399157547,21.958750000000002,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Optional costly,Observed,0.4,Point gain,21.0225,93.28686132699201,28.555,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Optional costly,Observed,0.4,Pooled gain,17.0325,92.55190989839393,25.08125,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Optional costly,Observed,0.4,Release-aware,27.191250000000004,97.33653894781649,30.578750000000003,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Optional costly,Union,0.2,Bounded,31.07125,84.4597890305582,53.84375,0.0,5.868729887723434,20.0,0.0
+Correct,Baseline,Reversed,Optional costly,Union,0.2,Learned gain,16.973750000000003,83.6476835118537,35.866249999999994,0.0,3.714747035643845,20.0,0.0
+Correct,Baseline,Reversed,Optional costly,Union,0.2,Oracle gain,17.982499999999998,86.21269652871632,30.70625,0.0,0.20767752498357672,20.0,0.0
+Correct,Baseline,Reversed,Optional costly,Union,0.2,Point gain,16.725,81.74376900665598,37.23375,0.0,3.5516189343900684,20.0,0.0
+Correct,Baseline,Reversed,Optional costly,Union,0.2,Pooled gain,16.31,82.37091666931909,36.46375,0.0,3.7961123856495553,20.0,0.0
+Correct,Baseline,Reversed,Optional costly,Union,0.2,Release-aware,21.39125,88.11873028172158,34.435,0.0,2.1960911164670454,20.0,0.0
+Correct,Baseline,Reversed,Optional costly,Union,0.4,Bounded,28.630000000000003,97.3796400654575,32.235,0.0,0.0,40.0,0.0
+Correct,Baseline,Reversed,Optional costly,Union,0.4,Learned gain,14.780000000000001,90.26145590526033,26.56125,0.0,1.7454812725182172,40.0,0.0
+Correct,Baseline,Reversed,Optional costly,Union,0.4,Oracle gain,14.3375,91.46762646972374,23.31125,0.0,0.08929687165934344,40.0,0.0
+Correct,Baseline,Reversed,Optional costly,Union,0.4,Point gain,19.759999999999998,91.57566287368971,29.766250000000003,0.0,0.7071121910793126,40.0,0.0
+Correct,Baseline,Reversed,Optional costly,Union,0.4,Pooled gain,16.68125,90.97071621816566,27.60625,0.0,1.2368716250115304,40.0,0.0
+Correct,Baseline,Reversed,Optional costly,Union,0.4,Release-aware,28.630000000000003,97.3796400654575,32.235,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Critical costly,Observed,0.2,Bounded,49.03125,91.49309670459189,77.68125,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Critical costly,Observed,0.2,Learned gain,35.22375,93.256503872183,57.76875,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Critical costly,Observed,0.2,Oracle gain,34.60125,94.15622729102697,54.271249999999995,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Critical costly,Observed,0.2,Point gain,34.185,93.05210841625114,57.375,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Critical costly,Observed,0.2,Pooled gain,37.6275,93.85648651315618,58.2925,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Critical costly,Observed,0.2,Release-aware,37.93875,93.93663560011534,58.35875,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Critical costly,Observed,0.4,Bounded,46.99875,96.04791366398123,57.8275,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Critical costly,Observed,0.4,Learned gain,32.76375,92.93643083382347,53.5225,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Critical costly,Observed,0.4,Oracle gain,31.58125,93.99973962783557,49.488749999999996,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Critical costly,Observed,0.4,Point gain,32.89125,93.10584526815322,53.25750000000001,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Critical costly,Observed,0.4,Pooled gain,44.21,95.67549549767057,56.029999999999994,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Critical costly,Observed,0.4,Release-aware,46.99875,96.04791366398123,57.8275,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Critical costly,Union,0.2,Bounded,45.73625,83.64691518520881,89.55875,0.0,5.868729887723434,20.0,0.0
+Correct,Correlated,Noisy,Critical costly,Union,0.2,Learned gain,27.901249999999997,87.73908103623688,65.65375,0.0,1.950901867662426,20.0,0.0
+Correct,Correlated,Noisy,Critical costly,Union,0.2,Oracle gain,30.3225,87.35576812966062,60.103750000000005,0.0,6.948332522245307,20.0,0.0
+Correct,Correlated,Noisy,Critical costly,Union,0.2,Point gain,27.87625,87.7564100829393,65.5575,0.0,2.01188400583431,20.0,0.0
+Correct,Correlated,Noisy,Critical costly,Union,0.2,Pooled gain,28.388749999999998,87.66125722242471,66.0975,0.0,2.1960911164670454,20.0,0.0
+Correct,Correlated,Noisy,Critical costly,Union,0.2,Release-aware,28.388749999999998,87.66125722242471,66.0975,0.0,2.1960911164670454,20.0,0.0
+Correct,Correlated,Noisy,Critical costly,Union,0.4,Bounded,47.96,96.15642560279474,58.46124999999999,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Critical costly,Union,0.4,Learned gain,32.7175,92.57870844232991,54.02875,0.0,0.6004289515561108,40.0,0.0
+Correct,Correlated,Noisy,Critical costly,Union,0.4,Oracle gain,31.641250000000003,93.74725369979309,49.89125,0.0,0.23605722971817306,40.0,0.0
+Correct,Correlated,Noisy,Critical costly,Union,0.4,Point gain,32.63125,92.6412071824687,53.7275,0.0,0.6798962132193516,40.0,0.0
+Correct,Correlated,Noisy,Critical costly,Union,0.4,Pooled gain,44.08875,95.64592478580457,56.06,0.0,0.0826547917100682,40.0,0.0
+Correct,Correlated,Noisy,Critical costly,Union,0.4,Release-aware,47.96,96.15642560279474,58.46124999999999,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Equal,Observed,0.2,Bounded,49.03125,91.49309670459189,63.35625,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Equal,Observed,0.2,Learned gain,27.3325,89.13587688924062,45.627500000000005,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Equal,Observed,0.2,Oracle gain,26.90625,90.50982663628649,42.886250000000004,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Equal,Observed,0.2,Point gain,27.11625,89.12188530862272,45.433749999999996,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Equal,Observed,0.2,Pooled gain,32.302499999999995,91.61436511518254,46.4225,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Equal,Observed,0.2,Release-aware,37.93875,93.93663560011534,48.14875,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Equal,Observed,0.4,Bounded,46.99875,96.04791366398123,53.651250000000005,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Equal,Observed,0.4,Learned gain,25.13375,89.44083040977316,42.91375,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Equal,Observed,0.4,Oracle gain,23.81875,90.48563519181182,39.83875,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Equal,Observed,0.4,Point gain,25.28875,89.60848996772924,42.78625,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Equal,Observed,0.4,Pooled gain,39.208749999999995,94.526285047983,48.42375,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Equal,Observed,0.4,Release-aware,46.99875,96.04791366398123,53.651250000000005,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Equal,Union,0.2,Bounded,45.73625,83.64691518520881,73.27625,0.0,5.868729887723434,20.0,0.0
+Correct,Correlated,Noisy,Equal,Union,0.2,Learned gain,25.47,86.23027954138581,48.660000000000004,0.0,2.26920606441401,20.0,0.0
+Correct,Correlated,Noisy,Equal,Union,0.2,Oracle gain,25.06625,87.69101682588617,45.79625,0.0,0.449674390927471,20.0,0.0
+Correct,Correlated,Noisy,Equal,Union,0.2,Point gain,24.935,85.89414968437876,48.690000000000005,0.0,2.459876291068424,20.0,0.0
+Correct,Correlated,Noisy,Equal,Union,0.2,Pooled gain,26.560000000000002,86.52196098043274,49.2575,0.0,2.4913964697444784,20.0,0.0
+Correct,Correlated,Noisy,Equal,Union,0.2,Release-aware,28.388749999999998,87.66125722242471,49.16875,0.0,2.1960911164670454,20.0,0.0
+Correct,Correlated,Noisy,Equal,Union,0.4,Bounded,47.96,96.15642560279474,54.42999999999999,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Equal,Union,0.4,Learned gain,24.723750000000003,88.39912851647037,44.25875,0.0,1.449589876066634,40.0,0.0
+Correct,Correlated,Noisy,Equal,Union,0.4,Oracle gain,23.83625,90.07289088108624,40.551249999999996,0.0,0.1466594143396889,40.0,0.0
+Correct,Correlated,Noisy,Equal,Union,0.4,Point gain,24.7075,88.54365606811082,44.0,0.0,1.501575917415576,40.0,0.0
+Correct,Correlated,Noisy,Equal,Union,0.4,Pooled gain,37.93875,93.85559646440014,48.28375,0.0,0.40184611410064947,40.0,0.0
+Correct,Correlated,Noisy,Equal,Union,0.4,Release-aware,47.96,96.15642560279474,54.42999999999999,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Optional costly,Observed,0.2,Bounded,49.03125,91.49309670459189,56.19375,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Optional costly,Observed,0.2,Learned gain,20.37875,83.82050050464363,34.802499999999995,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Optional costly,Observed,0.2,Oracle gain,18.69,83.79833985123027,33.0175,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Optional costly,Observed,0.2,Point gain,20.71875,84.08305007217379,34.902499999999996,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Optional costly,Observed,0.2,Pooled gain,24.105,86.84205493868294,35.89125,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Optional costly,Observed,0.2,Release-aware,37.93875,93.93663560011534,43.04375,0.0,0.0,20.0,0.0
+Correct,Correlated,Noisy,Optional costly,Observed,0.4,Bounded,46.99875,96.04791366398123,51.7975,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Optional costly,Observed,0.4,Learned gain,19.09125,84.79530947463675,33.47625,0.0,0.0,34.292500000000004,0.0
+Correct,Correlated,Noisy,Optional costly,Observed,0.4,Oracle gain,17.38375,85.092757827857,31.392500000000002,0.0,0.0,35.22125,0.0
+Correct,Correlated,Noisy,Optional costly,Observed,0.4,Point gain,19.771250000000002,85.13883082673837,34.04375,0.0,0.0,35.03125,0.0
+Correct,Correlated,Noisy,Optional costly,Observed,0.4,Pooled gain,30.473750000000003,91.58236495936175,39.8075,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Optional costly,Observed,0.4,Release-aware,46.99875,96.04791366398123,51.7975,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Optional costly,Union,0.2,Bounded,45.73625,83.64691518520881,69.2975,0.0,5.868729887723434,20.0,0.0
+Correct,Correlated,Noisy,Optional costly,Union,0.2,Learned gain,19.21625,80.40496165386826,41.34125,0.0,3.8471196167913484,20.0,0.0
+Correct,Correlated,Noisy,Optional costly,Union,0.2,Oracle gain,18.7225,82.27534102034733,35.12,0.0,0.18569265478391334,20.0,0.0
+Correct,Correlated,Noisy,Optional costly,Union,0.2,Point gain,19.330000000000002,80.58881346938182,41.225,0.0,3.795545162396153,20.0,0.0
+Correct,Correlated,Noisy,Optional costly,Union,0.2,Pooled gain,21.13625,81.96208585663597,41.78375,0.0,3.7961123856495553,20.0,0.0
+Correct,Correlated,Noisy,Optional costly,Union,0.2,Release-aware,28.388749999999998,87.66125722242471,41.87625,0.0,2.1960911164670454,20.0,0.0
+Correct,Correlated,Noisy,Optional costly,Union,0.4,Bounded,47.96,96.15642560279474,52.86625,0.0,0.0,40.0,0.0
+Correct,Correlated,Noisy,Optional costly,Union,0.4,Learned gain,18.169999999999998,82.7949401830068,37.845,0.0,2.822434935127761,37.083749999999995,0.0
+Correct,Correlated,Noisy,Optional costly,Union,0.4,Oracle gain,16.9525,84.61506553252771,32.28875,0.0,0.12127944430899953,39.54625,0.0
+Correct,Correlated,Noisy,Optional costly,Union,0.4,Point gain,18.767500000000002,83.13500412840509,38.35,0.0,2.8287301923947967,37.83,0.0
+Correct,Correlated,Noisy,Optional costly,Union,0.4,Pooled gain,28.891250000000003,90.06347381068022,41.0,0.0,1.2368716250115304,40.0,0.0
+Correct,Correlated,Noisy,Optional costly,Union,0.4,Release-aware,47.96,96.15642560279474,52.86625,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Critical costly,Observed,0.2,Bounded,49.03125,91.49309670459189,77.68125,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Critical costly,Observed,0.2,Learned gain,34.54875,93.30728023186984,56.936249999999994,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Critical costly,Observed,0.2,Oracle gain,34.60125,94.15622729102697,54.271249999999995,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Critical costly,Observed,0.2,Point gain,38.2275,93.85949130841195,58.8975,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Critical costly,Observed,0.2,Pooled gain,37.6275,93.85648651315618,58.2925,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Critical costly,Observed,0.2,Release-aware,37.93875,93.93663560011534,58.35875,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Critical costly,Observed,0.4,Bounded,46.99875,96.04791366398123,57.8275,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Critical costly,Observed,0.4,Learned gain,32.652499999999996,93.34039202395778,52.3275,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Critical costly,Observed,0.4,Oracle gain,31.58125,93.99973962783557,49.488749999999996,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Critical costly,Observed,0.4,Point gain,46.89375,95.96490430718023,57.82125,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Critical costly,Observed,0.4,Pooled gain,44.21,95.67549549767057,56.029999999999994,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Critical costly,Observed,0.4,Release-aware,46.99875,96.04791366398123,57.8275,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Critical costly,Union,0.2,Bounded,45.73625,83.64691518520881,89.55875,0.0,5.868729887723434,20.0,0.0
+Correct,Correlated,Reversed,Critical costly,Union,0.2,Learned gain,27.425,87.80532915069824,64.92,0.0,1.98994535159679,20.0,0.0
+Correct,Correlated,Reversed,Critical costly,Union,0.2,Oracle gain,30.3225,87.35576812966062,60.103750000000005,0.0,6.948332522245307,20.0,0.0
+Correct,Correlated,Reversed,Critical costly,Union,0.2,Point gain,29.01875,87.56177108115244,66.7975,0.0,2.3504376311794077,20.0,0.0
+Correct,Correlated,Reversed,Critical costly,Union,0.2,Pooled gain,28.388749999999998,87.66125722242471,66.0975,0.0,2.1960911164670454,20.0,0.0
+Correct,Correlated,Reversed,Critical costly,Union,0.2,Release-aware,28.388749999999998,87.66125722242471,66.0975,0.0,2.1960911164670454,20.0,0.0
+Correct,Correlated,Reversed,Critical costly,Union,0.4,Bounded,47.96,96.15642560279474,58.46124999999999,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Critical costly,Union,0.4,Learned gain,32.47375,92.90956201034227,52.74375,0.0,0.6121153185335511,40.0,0.0
+Correct,Correlated,Reversed,Critical costly,Union,0.4,Oracle gain,31.641250000000003,93.74725369979309,49.89125,0.0,0.23605722971817306,40.0,0.0
+Correct,Correlated,Reversed,Critical costly,Union,0.4,Point gain,47.35,96.07188047823807,58.083749999999995,0.0,0.008469594850961857,40.0,0.0
+Correct,Correlated,Reversed,Critical costly,Union,0.4,Pooled gain,44.08875,95.64592478580457,56.06,0.0,0.0826547917100682,40.0,0.0
+Correct,Correlated,Reversed,Critical costly,Union,0.4,Release-aware,47.96,96.15642560279474,58.46124999999999,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Equal,Observed,0.2,Bounded,49.03125,91.49309670459189,63.35625,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Equal,Observed,0.2,Learned gain,26.92625,89.3973915037468,44.78125,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Equal,Observed,0.2,Oracle gain,26.90625,90.50982663628649,42.886250000000004,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Equal,Observed,0.2,Point gain,34.271249999999995,92.13837956376457,47.50875,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Equal,Observed,0.2,Pooled gain,32.302499999999995,91.61436511518254,46.4225,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Equal,Observed,0.2,Release-aware,37.93875,93.93663560011534,48.14875,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Equal,Observed,0.4,Bounded,46.99875,96.04791366398123,53.651250000000005,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Equal,Observed,0.4,Learned gain,25.03,89.88205777136807,42.0675,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Equal,Observed,0.4,Oracle gain,23.81875,90.48563519181182,39.83875,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Equal,Observed,0.4,Point gain,45.61125,95.81052868875285,52.66375000000001,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Equal,Observed,0.4,Pooled gain,39.208749999999995,94.526285047983,48.42375,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Equal,Observed,0.4,Release-aware,46.99875,96.04791366398123,53.651250000000005,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Equal,Union,0.2,Bounded,45.73625,83.64691518520881,73.27625,0.0,5.868729887723434,20.0,0.0
+Correct,Correlated,Reversed,Equal,Union,0.2,Learned gain,24.89375,86.1680122087063,48.18875,0.0,2.326491463862416,20.0,0.0
+Correct,Correlated,Reversed,Equal,Union,0.2,Oracle gain,25.06625,87.69101682588617,45.79625,0.0,0.449674390927471,20.0,0.0
+Correct,Correlated,Reversed,Equal,Union,0.2,Point gain,27.4925,86.44438598470592,50.32,0.0,2.716278647603372,20.0,0.0
+Correct,Correlated,Reversed,Equal,Union,0.2,Pooled gain,26.560000000000002,86.52196098043274,49.2575,0.0,2.4913964697444784,20.0,0.0
+Correct,Correlated,Reversed,Equal,Union,0.2,Release-aware,28.388749999999998,87.66125722242471,49.16875,0.0,2.1960911164670454,20.0,0.0
+Correct,Correlated,Reversed,Equal,Union,0.4,Bounded,47.96,96.15642560279474,54.42999999999999,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Equal,Union,0.4,Learned gain,24.59,88.83045823838845,43.4,0.0,1.4241710061789745,40.0,0.0
+Correct,Correlated,Reversed,Equal,Union,0.4,Oracle gain,23.83625,90.07289088108624,40.551249999999996,0.0,0.1466594143396889,40.0,0.0
+Correct,Correlated,Reversed,Equal,Union,0.4,Point gain,44.20125,95.47366794799555,51.82125,0.0,0.1269811579570347,40.0,0.0
+Correct,Correlated,Reversed,Equal,Union,0.4,Pooled gain,37.93875,93.85559646440014,48.28375,0.0,0.40184611410064947,40.0,0.0
+Correct,Correlated,Reversed,Equal,Union,0.4,Release-aware,47.96,96.15642560279474,54.42999999999999,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Optional costly,Observed,0.2,Bounded,49.03125,91.49309670459189,56.19375,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Optional costly,Observed,0.2,Learned gain,20.3775,83.88154069962864,34.738749999999996,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Optional costly,Observed,0.2,Oracle gain,18.69,83.79833985123027,33.0175,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Optional costly,Observed,0.2,Point gain,26.691250000000004,87.93950579531905,37.458749999999995,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Optional costly,Observed,0.2,Pooled gain,24.105,86.84205493868294,35.89125,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Optional costly,Observed,0.2,Release-aware,37.93875,93.93663560011534,43.04375,0.0,0.0,20.0,0.0
+Correct,Correlated,Reversed,Optional costly,Observed,0.4,Bounded,46.99875,96.04791366398123,51.7975,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Optional costly,Observed,0.4,Learned gain,19.02375,85.03162994281844,33.2275,0.0,0.0,34.801249999999996,0.0
+Correct,Correlated,Reversed,Optional costly,Observed,0.4,Oracle gain,17.38375,85.092757827857,31.392500000000002,0.0,0.0,35.22125,0.0
+Correct,Correlated,Reversed,Optional costly,Observed,0.4,Point gain,41.441250000000004,94.7412825950059,47.76375,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Optional costly,Observed,0.4,Pooled gain,30.473750000000003,91.58236495936175,39.8075,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Optional costly,Observed,0.4,Release-aware,46.99875,96.04791366398123,51.7975,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Optional costly,Union,0.2,Bounded,45.73625,83.64691518520881,69.2975,0.0,5.868729887723434,20.0,0.0
+Correct,Correlated,Reversed,Optional costly,Union,0.2,Learned gain,19.1175,80.53886293891767,40.894999999999996,0.0,3.737965045372499,20.0,0.0
+Correct,Correlated,Reversed,Optional costly,Union,0.2,Oracle gain,18.7225,82.27534102034733,35.12,0.0,0.18569265478391334,20.0,0.0
+Correct,Correlated,Reversed,Optional costly,Union,0.2,Point gain,22.255000000000003,82.31507770808099,43.04375,0.0,4.132409886926101,20.0,0.0
+Correct,Correlated,Reversed,Optional costly,Union,0.2,Pooled gain,21.13625,81.96208585663597,41.78375,0.0,3.7961123856495553,20.0,0.0
+Correct,Correlated,Reversed,Optional costly,Union,0.2,Release-aware,28.388749999999998,87.66125722242471,41.87625,0.0,2.1960911164670454,20.0,0.0
+Correct,Correlated,Reversed,Optional costly,Union,0.4,Bounded,47.96,96.15642560279474,52.86625,0.0,0.0,40.0,0.0
+Correct,Correlated,Reversed,Optional costly,Union,0.4,Learned gain,18.08125,83.10996359626161,37.37,0.0,2.727228800384959,37.61875,0.0
+Correct,Correlated,Reversed,Optional costly,Union,0.4,Oracle gain,16.9525,84.61506553252771,32.28875,0.0,0.12127944430899953,39.54625,0.0
+Correct,Correlated,Reversed,Optional costly,Union,0.4,Point gain,37.92,93.20368800613988,46.4225,0.0,0.6280072782689358,40.0,0.0
+Correct,Correlated,Reversed,Optional costly,Union,0.4,Pooled gain,28.891250000000003,90.06347381068022,41.0,0.0,1.2368716250115304,40.0,0.0
+Correct,Correlated,Reversed,Optional costly,Union,0.4,Release-aware,47.96,96.15642560279474,52.86625,0.0,0.0,40.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Observed,0.2,Bounded,38.46875,92.40906371894933,61.515,14.804071631609364,1.1310563373692963,20.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Observed,0.2,Learned gain,32.3625,94.54335138801929,48.71625,14.759471864450898,1.1570111232890286,20.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Observed,0.2,Oracle gain,28.23875,93.10153756985748,44.378750000000004,9.218995849870506,4.015038680830487,20.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Observed,0.2,Point gain,32.05375,94.52550301744323,48.458749999999995,14.735267672599463,1.146841732034597,20.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Observed,0.2,Pooled gain,32.46125,94.43455410467749,49.135000000000005,14.759247448096755,1.1589568894556448,20.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Observed,0.2,Release-aware,32.67125,94.51318587927851,49.11625,14.804071631609364,1.1421374440054664,20.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Observed,0.4,Bounded,29.35375,97.34578912367647,36.04625,8.712150471532198,0.0,40.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Observed,0.4,Learned gain,24.5875,95.95063310429876,35.34,7.6464508896149,0.48115381856562667,40.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Observed,0.4,Oracle gain,22.8775,96.69997475802323,32.0575,1.2646386546232709,0.084583486930506,40.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Observed,0.4,Point gain,24.85,95.959446528523,35.6075,8.062043024413216,0.472612384927217,40.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Observed,0.4,Pooled gain,27.55125,96.90644697383519,35.385000000000005,8.69933549538035,0.14549571954429938,40.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Observed,0.4,Release-aware,29.35375,97.34578912367647,36.04625,8.712150471532198,0.0,40.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Union,0.2,Bounded,30.95875,81.55067033500767,78.08375,2.2768123418425597,7.88506359015296,20.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Union,0.2,Learned gain,21.213749999999997,85.56456447335401,61.26875,2.2768123418425597,5.223288111730676,20.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Union,0.2,Oracle gain,22.94875,84.45278182753246,52.08624999999999,1.6766913659773135,13.819136046574036,20.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Union,0.2,Point gain,21.10875,85.59023372482442,61.04375,2.2768123418425597,5.2482834299335215,20.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Union,0.2,Pooled gain,21.40875,85.47417272972609,62.1,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Union,0.2,Release-aware,21.40875,85.47417272972609,62.1,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Union,0.4,Bounded,30.246249999999996,97.39620778636638,36.87375,1.937678039625823,0.0,40.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Union,0.4,Learned gain,23.869999999999997,95.42477557032602,35.83875,1.6449373747301401,0.9182513631684175,40.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Union,0.4,Oracle gain,23.40375,96.2381349160556,33.39375,0.347034705330673,0.48004042549694403,40.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Union,0.4,Point gain,23.7275,95.36875242786813,35.86125,1.678913902442062,0.971833512692293,40.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Union,0.4,Pooled gain,26.786250000000003,96.57360857780853,35.66875,1.8054128491674966,0.35683067816554714,40.0,0.0
+Noisy,Baseline,Noisy,Critical costly,Union,0.4,Release-aware,30.246249999999996,97.39620778636638,36.87375,1.937678039625823,0.0,40.0,0.0
+Noisy,Baseline,Noisy,Equal,Observed,0.2,Bounded,38.46875,92.40906371894933,51.248749999999994,14.804071631609364,1.1310563373692963,20.0,0.0
+Noisy,Baseline,Noisy,Equal,Observed,0.2,Learned gain,28.736250000000002,92.353811090966,41.61125,13.605445325931607,1.6415817898105378,20.0,0.0
+Noisy,Baseline,Noisy,Equal,Observed,0.2,Oracle gain,24.91375,92.65141016875174,37.28875,5.054648977813424,0.3791485335206246,20.0,0.0
+Noisy,Baseline,Noisy,Equal,Observed,0.2,Point gain,28.57125,92.35838885956629,41.43875,13.611264432307479,1.6025264365183152,20.0,0.0
+Noisy,Baseline,Noisy,Equal,Observed,0.2,Pooled gain,28.5525,92.04157242117279,41.9525,13.573335318923025,1.633259986022333,20.0,0.0
+Noisy,Baseline,Noisy,Equal,Observed,0.2,Release-aware,32.67125,94.51318587927851,41.90875,14.804071631609364,1.1421374440054664,20.0,0.0
+Noisy,Baseline,Noisy,Equal,Observed,0.4,Bounded,29.35375,97.34578912367647,33.82125,8.712150471532198,0.0,40.0,0.0
+Noisy,Baseline,Noisy,Equal,Observed,0.4,Learned gain,20.90375,93.94234803684985,31.10375,6.543513632570736,0.9849985121221643,40.0,0.0
+Noisy,Baseline,Noisy,Equal,Observed,0.4,Oracle gain,19.0775,95.20241197984237,27.155,0.5881536606586344,0.042242341930934076,40.0,0.0
+Noisy,Baseline,Noisy,Equal,Observed,0.4,Point gain,21.4225,94.1293575185187,31.307499999999997,7.171268363429618,0.9311893507970661,40.0,0.0
+Noisy,Baseline,Noisy,Equal,Observed,0.4,Pooled gain,24.4675,95.53343571363675,31.9875,7.916099641832761,0.531462701838839,40.0,0.0
+Noisy,Baseline,Noisy,Equal,Observed,0.4,Release-aware,29.35375,97.34578912367647,33.82125,8.712150471532198,0.0,40.0,0.0
+Noisy,Baseline,Noisy,Equal,Union,0.2,Bounded,30.95875,81.55067033500767,62.026250000000005,2.2768123418425597,7.88506359015296,20.0,0.0
+Noisy,Baseline,Noisy,Equal,Union,0.2,Learned gain,20.99125,85.42668561177598,45.53375,2.247594012647531,5.31361531796289,20.0,0.0
+Noisy,Baseline,Noisy,Equal,Union,0.2,Oracle gain,19.326249999999998,85.61477260975718,43.553749999999994,1.187865686705823,2.570821384800829,20.0,0.0
+Noisy,Baseline,Noisy,Equal,Union,0.2,Point gain,20.67625,85.23210016364008,45.54625,2.2433737894389845,5.423422562389845,20.0,0.0
+Noisy,Baseline,Noisy,Equal,Union,0.2,Pooled gain,20.31,84.50145816915122,46.410000000000004,2.1899185058097825,5.3187215454078025,20.0,0.0
+Noisy,Baseline,Noisy,Equal,Union,0.2,Release-aware,21.40875,85.47417272972609,45.871249999999996,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Baseline,Noisy,Equal,Union,0.4,Bounded,30.246249999999996,97.39620778636638,34.628750000000004,1.937678039625823,0.0,40.0,0.0
+Noisy,Baseline,Noisy,Equal,Union,0.4,Learned gain,19.552500000000002,92.71340702511048,31.8225,1.349059802483863,1.9954101993023818,40.0,0.0
+Noisy,Baseline,Noisy,Equal,Union,0.4,Oracle gain,18.86,94.46894022285133,28.172500000000003,0.2132637424956926,0.1941093434347798,40.0,0.0
+Noisy,Baseline,Noisy,Equal,Union,0.4,Point gain,19.6025,92.90187305510844,31.555,1.3824503569254394,1.9992155130604363,40.0,0.0
+Noisy,Baseline,Noisy,Equal,Union,0.4,Pooled gain,22.52,94.3413538284888,32.0475,1.5290463986177758,1.2015694610649692,40.0,0.0
+Noisy,Baseline,Noisy,Equal,Union,0.4,Release-aware,30.246249999999996,97.39620778636638,34.628750000000004,1.937678039625823,0.0,40.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Observed,0.2,Bounded,38.46875,92.40906371894933,47.010000000000005,14.804071631609364,1.1310563373692963,20.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Observed,0.2,Learned gain,22.713749999999997,87.47466866094898,37.29875,11.224128507768352,2.574619537009327,20.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Observed,0.2,Oracle gain,20.5875,89.0539000105908,30.43125,1.86293960756404,0.08631701343580724,20.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Observed,0.2,Point gain,23.3275,87.9043879518371,37.37625,11.537018802033574,2.5084596899881957,20.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Observed,0.2,Pooled gain,22.161250000000003,86.8538111098802,37.42,10.978114891903157,2.669427144868141,20.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Observed,0.2,Release-aware,32.67125,94.51318587927851,39.0175,14.804071631609364,1.1421374440054664,20.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Observed,0.4,Bounded,29.35375,97.34578912367647,33.019999999999996,8.712150471532198,0.0,40.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Observed,0.4,Learned gain,17.195,91.00160485221559,28.31125,4.847758951875232,1.6581579560132138,40.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Observed,0.4,Oracle gain,16.03125,92.57194224059529,23.71,0.19570901552057657,0.03050114567432275,40.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Observed,0.4,Point gain,17.94125,91.24384628976284,28.848750000000003,5.59249510054467,1.579917245723601,40.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Observed,0.4,Pooled gain,19.4675,92.22704049125988,29.536250000000003,6.337153500498102,1.3249664836542112,40.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Observed,0.4,Release-aware,29.35375,97.34578912367647,33.019999999999996,8.712150471532198,0.0,40.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Union,0.2,Bounded,30.95875,81.55067033500767,59.442499999999995,2.2768123418425597,7.88506359015296,20.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Union,0.2,Learned gain,17.47625,81.32810854189391,42.808749999999996,1.9060392766226375,6.942936604422431,20.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Union,0.2,Oracle gain,17.93125,83.94271772298084,32.965,0.4541905047244862,0.34805820595039777,20.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Union,0.2,Point gain,17.6525,81.53823255966164,42.691250000000004,1.9633326426445492,6.8795012408582465,20.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Union,0.2,Pooled gain,16.57125,80.06448287180773,43.272499999999994,1.792059391665061,7.146067509650001,20.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Union,0.2,Release-aware,21.40875,85.47417272972609,40.417500000000004,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Union,0.4,Bounded,30.246249999999996,97.39620778636638,34.06125,1.937678039625823,0.0,40.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Union,0.4,Learned gain,15.138749999999998,88.68042921129624,30.7,0.9836574845503593,3.57700726616565,40.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Union,0.4,Oracle gain,14.83375,91.05811115892031,24.425,0.084794544332077,0.1281109125050769,40.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Union,0.4,Point gain,15.533750000000001,88.94334946316881,30.84375,1.089602873791756,3.5889067752568757,40.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Union,0.4,Pooled gain,17.146250000000002,89.97757061964867,30.891250000000003,1.1820514743420643,2.798463696914399,40.0,0.0
+Noisy,Baseline,Noisy,Optional costly,Union,0.4,Release-aware,30.246249999999996,97.39620778636638,34.06125,1.937678039625823,0.0,40.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Observed,0.2,Bounded,38.46875,92.40906371894933,61.515,14.804071631609364,1.1310563373692963,20.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Observed,0.2,Learned gain,31.84375,94.62335437395447,47.9125,14.759849772711348,1.1741297031030187,20.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Observed,0.2,Oracle gain,28.23875,93.10153756985748,44.378750000000004,9.218995849870506,4.015038680830487,20.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Observed,0.2,Point gain,33.05625,94.21612043759424,50.408750000000005,14.730880797616498,1.1672681979036084,20.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Observed,0.2,Pooled gain,32.46125,94.43455410467749,49.135000000000005,14.759247448096755,1.1589568894556448,20.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Observed,0.2,Release-aware,32.67125,94.51318587927851,49.11625,14.804071631609364,1.1421374440054664,20.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Observed,0.4,Bounded,29.35375,97.34578912367647,36.04625,8.712150471532198,0.0,40.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Observed,0.4,Learned gain,24.72625,96.14481142639502,34.915,7.881684190724146,0.45269785403113705,40.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Observed,0.4,Oracle gain,22.8775,96.69997475802323,32.0575,1.2646386546232709,0.084583486930506,40.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Observed,0.4,Point gain,29.10125,97.15888338219648,36.136250000000004,9.025730351666624,0.027109925168949556,40.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Observed,0.4,Pooled gain,27.55125,96.90644697383519,35.385000000000005,8.69933549538035,0.14549571954429938,40.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Observed,0.4,Release-aware,29.35375,97.34578912367647,36.04625,8.712150471532198,0.0,40.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Union,0.2,Bounded,30.95875,81.55067033500767,78.08375,2.2768123418425597,7.88506359015296,20.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Union,0.2,Learned gain,21.055,85.61675247436746,60.9525,2.2768123418425597,5.2298194653497925,20.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Union,0.2,Oracle gain,22.94875,84.45278182753246,52.08624999999999,1.6766913659773135,13.819136046574036,20.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Union,0.2,Point gain,21.8675,85.26221550062535,63.34125,2.2768123418425597,4.856557282639369,20.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Union,0.2,Pooled gain,21.40875,85.47417272972609,62.1,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Union,0.2,Release-aware,21.40875,85.47417272972609,62.1,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Union,0.4,Bounded,30.246249999999996,97.39620778636638,36.87375,1.937678039625823,0.0,40.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Union,0.4,Learned gain,23.88625,95.63111414948136,35.315,1.6884020281785959,0.8827469981972234,40.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Union,0.4,Oracle gain,23.40375,96.2381349160556,33.39375,0.347034705330673,0.48004042549694403,40.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Union,0.4,Point gain,28.671249999999997,96.97300906259915,36.5075,1.8768117407712583,0.14933994831941383,40.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Union,0.4,Pooled gain,26.786250000000003,96.57360857780853,35.66875,1.8054128491674966,0.35683067816554714,40.0,0.0
+Noisy,Baseline,Reversed,Critical costly,Union,0.4,Release-aware,30.246249999999996,97.39620778636638,36.87375,1.937678039625823,0.0,40.0,0.0
+Noisy,Baseline,Reversed,Equal,Observed,0.2,Bounded,38.46875,92.40906371894933,51.248749999999994,14.804071631609364,1.1310563373692963,20.0,0.0
+Noisy,Baseline,Reversed,Equal,Observed,0.2,Learned gain,28.5625,92.5395409367417,41.125,13.711786806797894,1.6364832987362,20.0,0.0
+Noisy,Baseline,Reversed,Equal,Observed,0.2,Oracle gain,24.91375,92.65141016875174,37.28875,5.054648977813424,0.3791485335206246,20.0,0.0
+Noisy,Baseline,Reversed,Equal,Observed,0.2,Point gain,29.18,91.61842079147176,43.292500000000004,13.482664358145097,1.6659028439670311,20.0,0.0
+Noisy,Baseline,Reversed,Equal,Observed,0.2,Pooled gain,28.5525,92.04157242117279,41.9525,13.573335318923025,1.633259986022333,20.0,0.0
+Noisy,Baseline,Reversed,Equal,Observed,0.2,Release-aware,32.67125,94.51318587927851,41.90875,14.804071631609364,1.1421374440054664,20.0,0.0
+Noisy,Baseline,Reversed,Equal,Observed,0.4,Bounded,29.35375,97.34578912367647,33.82125,8.712150471532198,0.0,40.0,0.0
+Noisy,Baseline,Reversed,Equal,Observed,0.4,Learned gain,21.201249999999998,94.35482283531283,30.70625,6.804162739065573,0.9197009810035407,40.0,0.0
+Noisy,Baseline,Reversed,Equal,Observed,0.4,Oracle gain,19.0775,95.20241197984237,27.155,0.5881536606586344,0.042242341930934076,40.0,0.0
+Noisy,Baseline,Reversed,Equal,Observed,0.4,Point gain,27.45875,96.31250057057254,33.666250000000005,8.625854701288048,0.2699214365038477,40.0,0.0
+Noisy,Baseline,Reversed,Equal,Observed,0.4,Pooled gain,24.4675,95.53343571363675,31.9875,7.916099641832761,0.531462701838839,40.0,0.0
+Noisy,Baseline,Reversed,Equal,Observed,0.4,Release-aware,29.35375,97.34578912367647,33.82125,8.712150471532198,0.0,40.0,0.0
+Noisy,Baseline,Reversed,Equal,Union,0.2,Bounded,30.95875,81.55067033500767,62.026250000000005,2.2768123418425597,7.88506359015296,20.0,0.0
+Noisy,Baseline,Reversed,Equal,Union,0.2,Learned gain,20.7075,85.33765556898493,45.4,2.2577858398720982,5.367202838469481,20.0,0.0
+Noisy,Baseline,Reversed,Equal,Union,0.2,Oracle gain,19.326249999999998,85.61477260975718,43.553749999999994,1.187865686705823,2.570821384800829,20.0,0.0
+Noisy,Baseline,Reversed,Equal,Union,0.2,Point gain,20.786250000000003,83.88134049801228,47.93125,2.1608021901928156,5.317092656174565,20.0,0.0
+Noisy,Baseline,Reversed,Equal,Union,0.2,Pooled gain,20.31,84.50145816915122,46.410000000000004,2.1899185058097825,5.3187215454078025,20.0,0.0
+Noisy,Baseline,Reversed,Equal,Union,0.2,Release-aware,21.40875,85.47417272972609,45.871249999999996,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Baseline,Reversed,Equal,Union,0.4,Bounded,30.246249999999996,97.39620778636638,34.628750000000004,1.937678039625823,0.0,40.0,0.0
+Noisy,Baseline,Reversed,Equal,Union,0.4,Learned gain,19.2375,93.16323823382933,30.75,1.416496112165444,1.9402449214898971,40.0,0.0
+Noisy,Baseline,Reversed,Equal,Union,0.4,Oracle gain,18.86,94.46894022285133,28.172500000000003,0.2132637424956926,0.1941093434347798,40.0,0.0
+Noisy,Baseline,Reversed,Equal,Union,0.4,Point gain,25.3725,95.06069505060523,33.6875,1.6341220721713428,0.777237892234516,40.0,0.0
+Noisy,Baseline,Reversed,Equal,Union,0.4,Pooled gain,22.52,94.3413538284888,32.0475,1.5290463986177758,1.2015694610649692,40.0,0.0
+Noisy,Baseline,Reversed,Equal,Union,0.4,Release-aware,30.246249999999996,97.39620778636638,34.628750000000004,1.937678039625823,0.0,40.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Observed,0.2,Bounded,38.46875,92.40906371894933,47.010000000000005,14.804071631609364,1.1310563373692963,20.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Observed,0.2,Learned gain,22.94625,87.77884856593502,37.15,11.33477831239404,2.539865715476861,20.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Observed,0.2,Oracle gain,20.5875,89.0539000105908,30.43125,1.86293960756404,0.08631701343580724,20.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Observed,0.2,Point gain,22.87375,86.3440455139693,38.73625,10.989525077705924,2.7202222679921877,20.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Observed,0.2,Pooled gain,22.161250000000003,86.8538111098802,37.42,10.978114891903157,2.669427144868141,20.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Observed,0.2,Release-aware,32.67125,94.51318587927851,39.0175,14.804071631609364,1.1421374440054664,20.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Observed,0.4,Bounded,29.35375,97.34578912367647,33.019999999999996,8.712150471532198,0.0,40.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Observed,0.4,Learned gain,17.40875,91.45250578188217,28.0625,5.159611661465437,1.6071828795719323,40.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Observed,0.4,Oracle gain,16.03125,92.57194224059529,23.71,0.19570901552057657,0.03050114567432275,40.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Observed,0.4,Point gain,23.12625,93.02721851872366,32.31875,7.3481511605696,1.0193810265361496,40.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Observed,0.4,Pooled gain,19.4675,92.22704049125988,29.536250000000003,6.337153500498102,1.3249664836542112,40.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Observed,0.4,Release-aware,29.35375,97.34578912367647,33.019999999999996,8.712150471532198,0.0,40.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Union,0.2,Bounded,30.95875,81.55067033500767,59.442499999999995,2.2768123418425597,7.88506359015296,20.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Union,0.2,Learned gain,17.38625,81.4705939890907,42.355000000000004,1.9000885688622826,6.81838892567762,20.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Union,0.2,Oracle gain,17.93125,83.94271772298084,32.965,0.4541905047244862,0.34805820595039777,20.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Union,0.2,Point gain,17.00625,79.33221356623702,44.345,1.746332586629984,7.051354036964388,20.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Union,0.2,Pooled gain,16.57125,80.06448287180773,43.272499999999994,1.792059391665061,7.146067509650001,20.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Union,0.2,Release-aware,21.40875,85.47417272972609,40.417500000000004,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Union,0.4,Bounded,30.246249999999996,97.39620778636638,34.06125,1.937678039625823,0.0,40.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Union,0.4,Learned gain,15.366249999999999,89.27141450092826,30.24,1.085065659203921,3.472366389856704,40.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Union,0.4,Oracle gain,14.83375,91.05811115892031,24.425,0.084794544332077,0.1281109125050769,40.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Union,0.4,Point gain,20.0825,90.45652673065054,32.9375,1.3326208290880053,2.1932595044114738,40.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Union,0.4,Pooled gain,17.146250000000002,89.97757061964867,30.891250000000003,1.1820514743420643,2.798463696914399,40.0,0.0
+Noisy,Baseline,Reversed,Optional costly,Union,0.4,Release-aware,30.246249999999996,97.39620778636638,34.06125,1.937678039625823,0.0,40.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Observed,0.2,Bounded,51.9125,91.60781198290682,77.53125,14.804071631609364,1.1310563373692963,20.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Observed,0.2,Learned gain,40.152499999999996,93.24600984447021,60.657500000000006,14.611170301995802,1.164515769799077,20.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Observed,0.2,Oracle gain,38.472500000000004,93.47549361345696,57.561249999999994,11.585744592959637,1.5103481961709273,20.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Observed,0.2,Point gain,39.160000000000004,93.09354210697224,60.34625,14.525375977112015,1.0313855094841453,20.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Observed,0.2,Pooled gain,42.23625,93.8454148855215,60.82875,14.759247448096755,1.1589568894556448,20.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Observed,0.2,Release-aware,42.496249999999996,93.93143358452689,60.847500000000004,14.804071631609364,1.1421374440054664,20.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Observed,0.4,Bounded,48.2425,96.09144127871608,58.561249999999994,8.712150471532198,0.0,40.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Observed,0.4,Learned gain,36.03625,92.94299474555639,55.3925,8.974686764274582,0.8483492433639943,40.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Observed,0.4,Oracle gain,34.46375,94.27128383099087,51.213750000000005,3.3620000431865527,0.09979261106409157,40.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Observed,0.4,Point gain,36.5325,93.22825152260201,55.30125,10.379662548395007,0.6967082730411519,40.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Observed,0.4,Pooled gain,45.769999999999996,95.69966041532525,57.04625,8.69933549538035,0.14549571954429938,40.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Observed,0.4,Release-aware,48.2425,96.09144127871608,58.561249999999994,8.712150471532198,0.0,40.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Union,0.2,Bounded,44.79,80.75389054864263,94.36875,2.2768123418425597,7.88506359015296,20.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Union,0.2,Learned gain,26.9125,85.19945516793412,68.9725,2.2768123418425597,4.650437301663483,20.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Union,0.2,Oracle gain,29.96875,84.5705144298665,62.873749999999994,2.2192563125767175,10.443217188248568,20.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Union,0.2,Point gain,26.651249999999997,85.23366017927026,68.94125,2.2768123418425597,4.430538088139276,20.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Union,0.2,Pooled gain,27.639999999999997,85.07027856444068,69.61375000000001,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Union,0.2,Release-aware,27.639999999999997,85.07027856444068,69.61375000000001,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Union,0.4,Bounded,49.1375,96.19973713728062,59.347500000000004,1.937678039625823,0.0,40.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Union,0.4,Learned gain,34.1625,92.2943582128804,55.17375,1.6876898870119708,1.5059094503739847,40.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Union,0.4,Oracle gain,32.323750000000004,93.65405149032095,50.5475,0.6990301293524387,0.3732244822550989,40.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Union,0.4,Point gain,33.805,92.39703396956517,54.677499999999995,1.8501521214672814,1.3829474745065344,40.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Union,0.4,Pooled gain,44.575,95.46927971643854,56.7275,1.8054128491674966,0.35683067816554714,40.0,0.0
+Noisy,Correlated,Noisy,Critical costly,Union,0.4,Release-aware,49.1375,96.19973713728062,59.347500000000004,1.937678039625823,0.0,40.0,0.0
+Noisy,Correlated,Noisy,Equal,Observed,0.2,Bounded,51.9125,91.60781198290682,66.04249999999999,14.804071631609364,1.1310563373692963,20.0,0.0
+Noisy,Correlated,Noisy,Equal,Observed,0.2,Learned gain,32.832499999999996,89.15849572042642,51.089999999999996,13.218924642188465,1.9456986662510662,20.0,0.0
+Noisy,Correlated,Noisy,Equal,Observed,0.2,Oracle gain,31.110000000000003,90.79030328315517,46.6175,4.9464107060433955,0.13364567221485935,20.0,0.0
+Noisy,Correlated,Noisy,Equal,Observed,0.2,Point gain,32.60125,89.25841540611853,50.68875,13.50169341042004,1.696646877376279,20.0,0.0
+Noisy,Correlated,Noisy,Equal,Observed,0.2,Pooled gain,37.066250000000004,91.45516191225185,51.45375,13.573335318923025,1.633259986022333,20.0,0.0
+Noisy,Correlated,Noisy,Equal,Observed,0.2,Release-aware,42.496249999999996,93.93143358452689,52.713750000000005,14.804071631609364,1.1421374440054664,20.0,0.0
+Noisy,Correlated,Noisy,Equal,Observed,0.4,Bounded,48.2425,96.09144127871608,54.822500000000005,8.712150471532198,0.0,40.0,0.0
+Noisy,Correlated,Noisy,Equal,Observed,0.4,Learned gain,29.127499999999998,89.39264385319873,46.99,7.1320827250723315,1.5884755574018263,40.0,0.0
+Noisy,Correlated,Noisy,Equal,Observed,0.4,Oracle gain,27.66375,91.13897499206249,42.583749999999995,1.1648577522028372,0.06258152413340849,40.0,0.0
+Noisy,Correlated,Noisy,Equal,Observed,0.4,Point gain,29.655,89.72600295776314,46.955,9.071303830887114,1.3619343962969968,40.0,0.0
+Noisy,Correlated,Noisy,Equal,Observed,0.4,Pooled gain,41.295,94.42432752808433,50.6825,7.916099641832761,0.531462701838839,40.0,0.0
+Noisy,Correlated,Noisy,Equal,Observed,0.4,Release-aware,48.2425,96.09144127871608,54.822500000000005,8.712150471532198,0.0,40.0,0.0
+Noisy,Correlated,Noisy,Equal,Union,0.2,Bounded,44.79,80.75389054864263,77.2,2.2768123418425597,7.88506359015296,20.0,0.0
+Noisy,Correlated,Noisy,Equal,Union,0.2,Learned gain,25.845,84.38897358307483,52.135000000000005,2.2375272370418093,4.90069545705498,20.0,0.0
+Noisy,Correlated,Noisy,Equal,Union,0.2,Oracle gain,23.2925,85.16588730569656,48.275,1.5869428120769986,1.0628250372407368,20.0,0.0
+Noisy,Correlated,Noisy,Equal,Union,0.2,Point gain,25.0025,84.06535739752033,51.8375,2.228759655739217,4.802345118435259,20.0,0.0
+Noisy,Correlated,Noisy,Equal,Union,0.2,Pooled gain,26.169999999999998,84.08708531630654,52.967499999999994,2.1899185058097825,5.3187215454078025,20.0,0.0
+Noisy,Correlated,Noisy,Equal,Union,0.2,Release-aware,27.639999999999997,85.07027856444068,52.782500000000006,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Correlated,Noisy,Equal,Union,0.4,Bounded,49.1375,96.19973713728062,55.535000000000004,1.937678039625823,0.0,40.0,0.0
+Noisy,Correlated,Noisy,Equal,Union,0.4,Learned gain,25.810000000000002,87.79392484050412,46.364999999999995,1.3015006321995783,3.088661421372943,40.0,0.0
+Noisy,Correlated,Noisy,Equal,Union,0.4,Oracle gain,24.43375,89.9988955786217,41.27375,0.276374566597147,0.22456676352395172,40.0,0.0
+Noisy,Correlated,Noisy,Equal,Union,0.4,Point gain,25.79125,88.05837704245418,45.90125,1.6060159714515194,2.851807020182575,40.0,0.0
+Noisy,Correlated,Noisy,Equal,Union,0.4,Pooled gain,38.1125,93.34965592163978,49.31,1.5290463986177758,1.2015694610649692,40.0,0.0
+Noisy,Correlated,Noisy,Equal,Union,0.4,Release-aware,49.1375,96.19973713728062,55.535000000000004,1.937678039625823,0.0,40.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Observed,0.2,Bounded,51.9125,91.60781198290682,61.23,14.804071631609364,1.1310563373692963,20.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Observed,0.2,Learned gain,26.026249999999997,83.72974179599251,44.652499999999996,11.187204037910831,3.0232311050669463,20.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Observed,0.2,Oracle gain,23.955000000000002,84.86810311581652,37.695,2.0518159225748733,0.08297000858325676,20.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Observed,0.2,Point gain,26.496249999999996,84.12467814400733,44.33875,11.939392743815706,2.7058749761283902,20.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Observed,0.2,Pooled gain,28.99875,86.33112067585478,44.87,10.978114891903157,2.669427144868141,20.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Observed,0.2,Release-aware,42.496249999999996,93.93143358452689,49.3725,14.804071631609364,1.1421374440054664,20.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Observed,0.4,Bounded,48.2425,96.09144127871608,53.34125,8.712150471532198,0.0,40.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Observed,0.4,Learned gain,23.6025,84.6946271456618,41.58875,5.813564349713426,2.5778997435223454,35.47875,0.0
+Noisy,Correlated,Noisy,Optional costly,Observed,0.4,Oracle gain,21.651249999999997,86.39720051235922,35.0325,0.13816975901811468,0.049083884145797146,39.4225,0.0
+Noisy,Correlated,Noisy,Optional costly,Observed,0.4,Point gain,24.5975,85.29390320418956,41.78125,7.863712010612805,2.2419843212444617,35.9675,0.0
+Noisy,Correlated,Noisy,Optional costly,Observed,0.4,Pooled gain,33.40625,91.27689163551517,44.71875,6.337153500498102,1.3249664836542112,40.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Observed,0.4,Release-aware,48.2425,96.09144127871608,53.34125,8.712150471532198,0.0,40.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Union,0.2,Bounded,44.79,80.75389054864263,74.12625,2.2768123418425597,7.88506359015296,20.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Union,0.2,Learned gain,20.0275,78.67403080415264,48.0225,1.9190138078974517,7.121227708995903,20.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Union,0.2,Oracle gain,19.44375,81.5420805376986,36.82,0.4834669744622914,0.29554132665976685,20.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Union,0.2,Point gain,20.057499999999997,78.92267164309591,47.24125,2.00967431782186,6.6737692903684565,20.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Union,0.2,Pooled gain,21.33125,79.66918139512933,48.50875,1.792059391665061,7.146067509650001,20.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Union,0.2,Release-aware,27.639999999999997,85.07027856444068,47.05375,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Union,0.4,Bounded,49.1375,96.19973713728062,54.27,1.937678039625823,0.0,40.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Union,0.4,Learned gain,19.0425,81.70262845650791,43.082499999999996,0.9052538445262328,5.3733963365424255,38.04625,0.0
+Noisy,Correlated,Noisy,Optional costly,Union,0.4,Oracle gain,17.45625,84.36098937717881,33.3575,0.056594707863991525,0.18056771637997904,39.996249999999996,0.0
+Noisy,Correlated,Noisy,Optional costly,Union,0.4,Point gain,19.57375,82.25093711041772,42.7425,1.26289235371959,4.927312856467938,38.7725,0.0
+Noisy,Correlated,Noisy,Optional costly,Union,0.4,Pooled gain,29.32125,89.1061025141474,44.1825,1.1820514743420643,2.798463696914399,40.0,0.0
+Noisy,Correlated,Noisy,Optional costly,Union,0.4,Release-aware,49.1375,96.19973713728062,54.27,1.937678039625823,0.0,40.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Observed,0.2,Bounded,51.9125,91.60781198290682,77.53125,14.804071631609364,1.1310563373692963,20.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Observed,0.2,Learned gain,39.5325,93.33375033818012,59.907500000000006,14.675865353504012,1.0637580149442674,20.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Observed,0.2,Oracle gain,38.472500000000004,93.47549361345696,57.561249999999994,11.585744592959637,1.5103481961709273,20.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Observed,0.2,Point gain,42.8875,93.82026911417907,61.435,14.774092912653828,1.2467301793586296,20.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Observed,0.2,Pooled gain,42.23625,93.8454148855215,60.82875,14.759247448096755,1.1589568894556448,20.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Observed,0.2,Release-aware,42.496249999999996,93.93143358452689,60.847500000000004,14.804071631609364,1.1421374440054664,20.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Observed,0.4,Bounded,48.2425,96.09144127871608,58.561249999999994,8.712150471532198,0.0,40.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Observed,0.4,Learned gain,36.20125,93.3320274315123,54.654999999999994,10.024213329047623,0.7003253071526376,40.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Observed,0.4,Oracle gain,34.46375,94.27128383099087,51.213750000000005,3.3620000431865527,0.09979261106409157,40.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Observed,0.4,Point gain,48.09375,96.0069048952643,58.52374999999999,8.625554231880532,0.01696354840678007,40.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Observed,0.4,Pooled gain,45.769999999999996,95.69966041532525,57.04625,8.69933549538035,0.14549571954429938,40.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Observed,0.4,Release-aware,48.2425,96.09144127871608,58.561249999999994,8.712150471532198,0.0,40.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Union,0.2,Bounded,44.79,80.75389054864263,94.36875,2.2768123418425597,7.88506359015296,20.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Union,0.2,Learned gain,26.49,85.26609715314342,68.6525,2.2768123418425597,4.4285793922639805,20.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Union,0.2,Oracle gain,29.96875,84.5705144298665,62.873749999999994,2.2192563125767175,10.443217188248568,20.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Union,0.2,Point gain,28.326249999999998,84.91323583054489,70.25874999999999,2.2768123418425597,5.285517830503856,20.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Union,0.2,Pooled gain,27.639999999999997,85.07027856444068,69.61375000000001,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Union,0.2,Release-aware,27.639999999999997,85.07027856444068,69.61375000000001,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Union,0.4,Bounded,49.1375,96.19973713728062,59.347500000000004,1.937678039625823,0.0,40.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Union,0.4,Learned gain,33.72,92.64897117125938,53.88125,1.8636044869380348,1.3107213121282528,40.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Union,0.4,Oracle gain,32.323750000000004,93.65405149032095,50.5475,0.6990301293524387,0.3732244822550989,40.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Union,0.4,Point gain,47.7625,96.0141989064401,58.458749999999995,1.8765456216518337,0.12564036661361827,40.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Union,0.4,Pooled gain,44.575,95.46927971643854,56.7275,1.8054128491674966,0.35683067816554714,40.0,0.0
+Noisy,Correlated,Reversed,Critical costly,Union,0.4,Release-aware,49.1375,96.19973713728062,59.347500000000004,1.937678039625823,0.0,40.0,0.0
+Noisy,Correlated,Reversed,Equal,Observed,0.2,Bounded,51.9125,91.60781198290682,66.04249999999999,14.804071631609364,1.1310563373692963,20.0,0.0
+Noisy,Correlated,Reversed,Equal,Observed,0.2,Learned gain,32.3275,89.4315192626017,50.125,13.581826698272172,1.7625847371573067,20.0,0.0
+Noisy,Correlated,Reversed,Equal,Observed,0.2,Oracle gain,31.110000000000003,90.79030328315517,46.6175,4.9464107060433955,0.13364567221485935,20.0,0.0
+Noisy,Correlated,Reversed,Equal,Observed,0.2,Point gain,39.041250000000005,91.92256644112003,52.64125,13.784810985443633,1.7318329331540312,20.0,0.0
+Noisy,Correlated,Reversed,Equal,Observed,0.2,Pooled gain,37.066250000000004,91.45516191225185,51.45375,13.573335318923025,1.633259986022333,20.0,0.0
+Noisy,Correlated,Reversed,Equal,Observed,0.2,Release-aware,42.496249999999996,93.93143358452689,52.713750000000005,14.804071631609364,1.1421374440054664,20.0,0.0
+Noisy,Correlated,Reversed,Equal,Observed,0.4,Bounded,48.2425,96.09144127871608,54.822500000000005,8.712150471532198,0.0,40.0,0.0
+Noisy,Correlated,Reversed,Equal,Observed,0.4,Learned gain,29.088749999999997,89.89605674652712,46.103750000000005,8.48450170920581,1.4060471567535544,40.0,0.0
+Noisy,Correlated,Reversed,Equal,Observed,0.4,Oracle gain,27.66375,91.13897499206249,42.583749999999995,1.1648577522028372,0.06258152413340849,40.0,0.0
+Noisy,Correlated,Reversed,Equal,Observed,0.4,Point gain,46.7575,95.78121112372556,53.86,8.436278928479178,0.15741484195058286,40.0,0.0
+Noisy,Correlated,Reversed,Equal,Observed,0.4,Pooled gain,41.295,94.42432752808433,50.6825,7.916099641832761,0.531462701838839,40.0,0.0
+Noisy,Correlated,Reversed,Equal,Observed,0.4,Release-aware,48.2425,96.09144127871608,54.822500000000005,8.712150471532198,0.0,40.0,0.0
+Noisy,Correlated,Reversed,Equal,Union,0.2,Bounded,44.79,80.75389054864263,77.2,2.2768123418425597,7.88506359015296,20.0,0.0
+Noisy,Correlated,Reversed,Equal,Union,0.2,Learned gain,25.11875,84.32408816483054,51.51875,2.2671215094451305,4.67469201339223,20.0,0.0
+Noisy,Correlated,Reversed,Equal,Union,0.2,Oracle gain,23.2925,85.16588730569656,48.275,1.5869428120769986,1.0628250372407368,20.0,0.0
+Noisy,Correlated,Reversed,Equal,Union,0.2,Point gain,27.08125,83.93863788996515,54.128750000000004,2.1899185058097825,5.823954927580471,20.0,0.0
+Noisy,Correlated,Reversed,Equal,Union,0.2,Pooled gain,26.169999999999998,84.08708531630654,52.967499999999994,2.1899185058097825,5.3187215454078025,20.0,0.0
+Noisy,Correlated,Reversed,Equal,Union,0.2,Release-aware,27.639999999999997,85.07027856444068,52.782500000000006,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Correlated,Reversed,Equal,Union,0.4,Bounded,49.1375,96.19973713728062,55.535000000000004,1.937678039625823,0.0,40.0,0.0
+Noisy,Correlated,Reversed,Equal,Union,0.4,Learned gain,25.55875,88.2430143434437,45.35875,1.5627667066726554,2.811436673421974,40.0,0.0
+Noisy,Correlated,Reversed,Equal,Union,0.4,Oracle gain,24.43375,89.9988955786217,41.27375,0.276374566597147,0.22456676352395172,40.0,0.0
+Noisy,Correlated,Reversed,Equal,Union,0.4,Point gain,43.86125,94.97066784830234,52.32875,1.7056873978428306,0.6508244990911475,40.0,0.0
+Noisy,Correlated,Reversed,Equal,Union,0.4,Pooled gain,38.1125,93.34965592163978,49.31,1.5290463986177758,1.2015694610649692,40.0,0.0
+Noisy,Correlated,Reversed,Equal,Union,0.4,Release-aware,49.1375,96.19973713728062,55.535000000000004,1.937678039625823,0.0,40.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Observed,0.2,Bounded,51.9125,91.60781198290682,61.23,14.804071631609364,1.1310563373692963,20.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Observed,0.2,Learned gain,26.0375,83.87954244398642,44.17375,11.84693675512165,2.760221055622267,20.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Observed,0.2,Oracle gain,23.955000000000002,84.86810311581652,37.695,2.0518159225748733,0.08297000858325676,20.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Observed,0.2,Point gain,31.435000000000002,87.26045970579563,46.65125,11.345814492481981,2.8063801927009084,20.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Observed,0.2,Pooled gain,28.99875,86.33112067585478,44.87,10.978114891903157,2.669427144868141,20.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Observed,0.2,Release-aware,42.496249999999996,93.93143358452689,49.3725,14.804071631609364,1.1421374440054664,20.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Observed,0.4,Bounded,48.2425,96.09144127871608,53.34125,8.712150471532198,0.0,40.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Observed,0.4,Learned gain,23.59125,85.04231151431937,40.9775,7.073142815599475,2.3335346541771123,35.9125,0.0
+Noisy,Correlated,Reversed,Optional costly,Observed,0.4,Oracle gain,21.651249999999997,86.39720051235922,35.0325,0.13816975901811468,0.049083884145797146,39.4225,0.0
+Noisy,Correlated,Reversed,Optional costly,Observed,0.4,Point gain,42.84875,94.39284247036407,50.5625,7.694249294471405,0.722113607019679,40.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Observed,0.4,Pooled gain,33.40625,91.27689163551517,44.71875,6.337153500498102,1.3249664836542112,40.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Observed,0.4,Release-aware,48.2425,96.09144127871608,53.34125,8.712150471532198,0.0,40.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Union,0.2,Bounded,44.79,80.75389054864263,74.12625,2.2768123418425597,7.88506359015296,20.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Union,0.2,Learned gain,19.725,78.85462865365324,46.875,2.043318498097646,6.635250406780069,20.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Union,0.2,Oracle gain,19.44375,81.5420805376986,36.82,0.4834669744622914,0.29554132665976685,20.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Union,0.2,Point gain,22.557499999999997,79.77878458098698,50.435,1.7788750745838606,7.727201995391395,20.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Union,0.2,Pooled gain,21.33125,79.66918139512933,48.50875,1.792059391665061,7.146067509650001,20.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Union,0.2,Release-aware,27.639999999999997,85.07027856444068,47.05375,2.2768123418425597,4.969905892013029,20.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Union,0.4,Bounded,49.1375,96.19973713728062,54.27,1.937678039625823,0.0,40.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Union,0.4,Learned gain,18.8675,82.17807028048318,41.89,1.1770103930779439,4.873455167519926,38.70875,0.0
+Noisy,Correlated,Reversed,Optional costly,Union,0.4,Oracle gain,17.45625,84.36098937717881,33.3575,0.056594707863991525,0.18056771637997904,39.996249999999996,0.0
+Noisy,Correlated,Reversed,Optional costly,Union,0.4,Point gain,37.0875,92.09035637759654,48.2575,1.4479939893931577,1.9650835293787243,40.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Union,0.4,Pooled gain,29.32125,89.1061025141474,44.1825,1.1820514743420643,2.798463696914399,40.0,0.0
+Noisy,Correlated,Reversed,Optional costly,Union,0.4,Release-aware,49.1375,96.19973713728062,54.27,1.937678039625823,0.0,40.0,0.0

@@ -1,0 +1,2 @@
+# Preserve exact protocol and data bytes for recorded SHA-256 checks.
+* -text

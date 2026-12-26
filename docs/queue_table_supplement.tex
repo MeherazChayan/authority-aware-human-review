@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\caption{Nominal burst scenario, two slots. Wait is mean ticks for completed safe work. Loss, cost and estimated gap are per 100 proposals.}
+\label{tab:queue}
+\centering\footnotesize
+\setlength{\tabcolsep}{2.7pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Policy & Loss & Safe (\%) & Wait & Cost & Gap \\
+\midrule
+Risk-ranked & 21.00 & 97.63 & 2.86 & 43.71 & -- \\
+Bounded & 19.78 & 95.63 & 2.85 & 45.39 & 5.58 \\
+Release-aware & 19.42 & 96.30 & 2.83 & 43.89 & 3.48 \\
+EDF & 22.22 & 97.42 & 3.10 & 46.79 & 8.43 \\
+Value-greedy & 15.56 & 93.61 & 2.68 & 43.16 & 1.77 \\
+Rolling & 14.84 & 94.39 & 3.06 & 43.65 & 2.31 \\
+No-delay objective & 15.47 & 95.60 & 3.31 & 44.11 & 3.09 \\
+No-gate & 20.41 & 97.57 & 3.11 & 44.89 & -- \\
+Offline matching & 14.77 & 95.02 & 2.86 & 41.40 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{table}

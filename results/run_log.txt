@@ -1,0 +1,33 @@
+Checked regime: Nominal
+Checked regime: Hidden risk
+Checked regime: Weak reviewer
+Checked regime: Combined
+Checked regime: Label noise
+Completed seeds through 1010
+Completed seeds through 1020
+Completed seeds through 1030
+Completed seeds through 1040
+{
+  "seeds": 40,
+  "base_proposals": 80000,
+  "regime_proposal_rows": 400000,
+  "policy_batches": 5200,
+  "policy_proposal_decisions": 10400000,
+  "observed_critical_unreviewed_executed_mandatory": 0,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "config_sha256": "2a144da409bb7765364f326963bb4c4473ab7f9e56302724c47fc1f1327830b7",
+  "elapsed_seconds": 17.919
+}
+{'mean': -5.891250000000001, 'lo': -6.695815310544783, 'hi': -5.086684689455219, 'n': 40, 'contrast': 'Bounded minus Risk-ranked, nominal at 20% capacity, loss per 100'}
+          policy  loss_per100  unsafe_per100  safe_completion  held_pct  review_pct  veto_pct  true_critical_unreviewed_pct
+          Random     62.14875       13.46125        99.010240   0.00000        20.0   3.51125                     80.054352
+     Uncertainty     43.08250       10.60000        99.177235   0.00000        20.0   6.23250                     65.587317
+     Consequence     39.23375       12.22875        99.087589   0.00000        20.0   4.67875                     23.534663
+     Risk-ranked     33.51500       10.98000        99.169806   0.00000        20.0   5.85875                     34.495033
+Mandatory random     26.65625       10.83125        93.366779   6.19375        20.0   4.67875                      0.000000
+         Bounded     27.62375       10.93875        92.480235   6.19375        20.0   5.31375                      0.000000
+      Autonomous     74.45750       16.14250       100.000000   0.00000         0.0   0.00000                    100.000000
+Universal review     11.30000        2.47750        95.009371   0.00000       100.0  17.84875                      0.000000

@@ -1,0 +1,5 @@
+PASS: 1,200 queue scenarios, 10,800 policy evaluations, 2,592,000 policy-proposal decisions and matching bounds verified.
+PASS: Qwen/Qwen2.5-0.5B-Instruct-GGUF 100 actual model responses, 400 paired context/policy/draw rows and gate invariant verified.
+PASS: Qwen/Qwen2.5-1.5B-Instruct-GGUF 100 actual model responses, 400 paired context/policy/draw rows and gate invariant verified.
+PASS: shared inputs and protocol hashes verified for both model sizes.
+PASS: true predictive entropy baseline with matched original seeds.

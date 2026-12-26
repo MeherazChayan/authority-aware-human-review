@@ -1,0 +1,16 @@
+{
+  "dataset_revision": "24881cc7586180a9c9742a7dd838aea97d008235",
+  "sha256": "be9223b6bf34f996cdace9b1c0d43876df0e480bcb9322e6a7f774de0f2f0eed",
+  "all_rows": 35670,
+  "ai_rows": 17973,
+  "excluded_zero_response": 331,
+  "analyzed_rows": 17642,
+  "n_participants": 567,
+  "test_rows": 5672,
+  "test_participants": 181,
+  "development_rows": 11970,
+  "development_participants": 386,
+  "solver_status": {
+    "0.0": 696
+  }
+}

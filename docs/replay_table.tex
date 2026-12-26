@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\caption{Retrospective AgentDojo release at 20\% review capacity. Attack successes retained per 100 archived runs and useful retention (\%).}
+\label{tab:replay}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{GPT-4o} & \multicolumn{2}{c}{Claude 3.5} \\
+Policy & Attack & Useful & Attack & Useful \\
+\midrule
+Risk-ranked & 29.96 & 99.27 & 22.68 & 99.21 \\
+Mandatory random & 11.97 & 93.19 & 14.00 & 91.38 \\
+Bounded & 12.04 & 99.27 & 13.93 & 95.47 \\
+Release-aware & 12.06 & 87.93 & 13.58 & 89.21 \\
+\bottomrule
+\end{tabular}
+\end{table}

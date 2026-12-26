@@ -1,0 +1,37 @@
+test_exhaustive_optimum (test_cost_aware.TestCostAware.test_exhaustive_optimum) ... ok
+test_gate (test_cost_aware.TestCostAware.test_gate) ... ok
+test_protected_exchange (test_cost_aware.TestCostAware.test_protected_exchange) ... ok
+test_zero_benefit_no_review (test_cost_aware.TestCostAware.test_zero_benefit_no_review) ... ok
+test_audit_hash (test_gateway.TestGateway.test_audit_hash) ... ok
+test_bound_approval_and_no_replay (test_gateway.TestGateway.test_bound_approval_and_no_replay) ... ok
+test_concurrent_capacity (test_gateway.TestGateway.test_concurrent_capacity) ... ok
+test_immutable_binding (test_gateway.TestGateway.test_immutable_binding) ... ok
+test_no_response_fails_closed_even_if_optional (test_gateway.TestGateway.test_no_response_fails_closed_even_if_optional) ... ok
+test_policy_and_registry (test_gateway.TestGateway.test_policy_and_registry) ... ok
+test_protected_expiry_and_optional_execution (test_gateway.TestGateway.test_protected_expiry_and_optional_execution) ... ok
+test_reject_defer_and_stale_token (test_gateway.TestGateway.test_reject_defer_and_stale_token) ... ok
+test_deterministic_policy_outcomes (test_heterogeneous.Heterogeneous.test_deterministic_policy_outcomes) ... ok
+test_dispatch_label_independence (test_heterogeneous.Heterogeneous.test_dispatch_label_independence) ... ok
+test_load_rate (test_heterogeneous.Heterogeneous.test_load_rate) ... ok
+test_allocation_blind_to_labels_and_responses (test_queue_model.QueueTests.test_allocation_blind_to_labels_and_responses) ... ok
+test_assignment_exhaustive (test_queue_model.QueueTests.test_assignment_exhaustive) ... ok
+test_capacity_deadline_gate_and_lower_bound (test_queue_model.QueueTests.test_capacity_deadline_gate_and_lower_bound) ... ok
+test_protected_zero_capacity (test_queue_model.QueueTests.test_protected_zero_capacity) ... /workspace/scratch/0a9304314739/ieee_priority/research/src/queue_model.py:105: RuntimeWarning: invalid value encountered in scalar divide
+  estimated_cost=100*(baseline-gg)/n,review_pct=100*reviewed.mean(),utilisation=100*reviewed.sum()/(end*capacity),
+ok
+test_budget_and_reproducibility (test_simulator.GateTests.test_budget_and_reproducibility) ... ok
+test_invalid_input (test_simulator.GateTests.test_invalid_input) ... ok
+test_invalid_review_state (test_simulator.GateTests.test_invalid_review_state) ... ok
+test_metric_accounting (test_simulator.GateTests.test_metric_accounting) ... ok
+test_missing_response (test_simulator.GateTests.test_missing_response) ... ok
+test_no_unreviewed_mandatory_action_executes (test_simulator.GateTests.test_no_unreviewed_mandatory_action_executes) ... ok
+test_prioritized_review_and_hold (test_simulator.GateTests.test_prioritized_review_and_hold) ... ok
+test_references (test_simulator.GateTests.test_references) ... ok
+test_release_aware_rank_and_gate (test_simulator.GateTests.test_release_aware_rank_and_gate) ... ok
+test_response_without_review_is_not_authorization (test_simulator.GateTests.test_response_without_review_is_not_authorization) ... ok
+test_routing_independent_of_ground_truth (test_simulator.GateTests.test_routing_independent_of_ground_truth) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.381s
+
+OK

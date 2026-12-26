@@ -1,0 +1,6 @@
+Round 1: applied 4 supplied decisions.
+Round 2: applied 12 supplied decisions.
+Round 3: restored audited nondeterminism {'timestamp': 12, 'last_modified': 12}.
+Round 3: applied 36 supplied decisions.
+Round 4: applied 24 supplied decisions.
+Round 5: 24 unique cases, 24 active episode branches. Awaiting /workspace/scratch/cadb818cb6b9/end_to_end_chat/runs/Astra/round_05_responses.jsonl.
